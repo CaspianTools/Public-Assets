@@ -54,6 +54,20 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-104-readable-bounces.md"
     },
     {
+      "id": "caspian-office/release-notes/1.242/1.242.3.md",
+      "folder": "caspian-office",
+      "product": "Caspian Office",
+      "title": "Caspian Office is now also at caspiantoolbox.com",
+      "date": "2026-11-29",
+      "type": "release",
+      "version": "1.242.3",
+      "social": true,
+      "summary": "Caspian Office now has a second address, caspiantoolbox.com. Search results, shared links and exported documents point there, and the old address keeps working.",
+      "body": "![](https://caspianoffice.io/release/v1.242.3.png)\n\nCaspian Office now has a second address, caspiantoolbox.com. Search results, shared links and exported documents point there, and the old address keeps working.\n\n- **Improved — New main address.** Share links, social cards and the mark on exported documents now use caspiantoolbox.com.\n- **Improved — The old address keeps working.** caspianoffice.io serves the same site, so bookmarks and links still open.\n\nSame free, private, in-browser tools. Your files never leave your device.\n\n🔗 Live: https://caspiantoolbox.com\n📝 Changelog: https://caspiantoolbox.com/changelog\n\n---\n\n## Full changes\n\n### Changed\n- New main address: caspiantoolbox.com. Search results, shared links, social preview cards and exported documents now point at it. The same tools, the same private in-browser experience.\n- The old address keeps working. caspianoffice.io serves the same site for now, so bookmarks and links keep working.\n\n## Get it\n\n- Web: https://caspiantoolbox.com\n- Workspace (installable app): https://caspiantoolbox.com/app/",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-office/release-notes/1.242/1.242.3.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-office/release-notes/1.242/1.242.3.md"
+    },
+    {
       "id": "zekio/updates/2026/2026-11-20-zekio-2-26-isg-ve-yos-icin-172-yeni-test.md",
       "folder": "zekio",
       "product": "Zekio",
