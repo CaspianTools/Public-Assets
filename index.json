@@ -15,6 +15,19 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-bounces-page-and-api.md"
     },
     {
+      "id": "caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-1-bounces-in-junk-and-trash.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.105.1 — Bounces include Junk Mail",
+      "date": "2026-11-29",
+      "type": "release",
+      "social": false,
+      "summary": "The Bounces page (under This mailbox in the sidebar) now also lists bounce reports that ended up in Junk Mail, each marked with the folder's name. Reports someone moved to Trash aren't listed, but the page now says how many there are, with a link to open Trash, so no bounce goes unnoticed. The sending API's list of bounces includes the ones in Junk Mail too. See the Inbox help.",
+      "body": "The **Bounces** page (under **This mailbox** in the sidebar) now also lists bounce reports that ended up in Junk Mail, each marked with the folder's name.\nReports someone moved to Trash aren't listed, but the page now says how many there are, with a link to open Trash, so no bounce goes unnoticed.\nThe sending API's list of bounces includes the ones in Junk Mail too.\nSee the [Inbox help](https://sendhaste.com/en/help/inbox).",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-1-bounces-in-junk-and-trash.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-1-bounces-in-junk-and-trash.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-11-29-sendhaste-2-104-readable-bounces.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
