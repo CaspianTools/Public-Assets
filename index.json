@@ -15,6 +15,19 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-bounces-page-and-api.md"
     },
     {
+      "id": "caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-3-every-bounce-listed.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.105.3 — Every bounce of the period is listed",
+      "date": "2026-11-29",
+      "type": "release",
+      "social": false,
+      "summary": "The Bounces page, under This mailbox in the sidebar, now finds every bounce report of the last 7 or 30 days. Before, some older reports could be left out of the list and its counts. The sending API's list of bounces finds them all too, so an app reading it sees the full picture. More in the help center: https://sendhaste.com/en/help/inbox",
+      "body": "The Bounces page, under This mailbox in the sidebar, now finds every bounce report of the last 7 or 30 days. Before, some older reports could be left out of the list and its counts.\nThe sending API's list of bounces finds them all too, so an app reading it sees the full picture.\nMore in the help center: https://sendhaste.com/en/help/inbox",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-3-every-bounce-listed.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-3-every-bounce-listed.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-11-29-sendhaste-2-105-2-clearer-bounce-results.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
