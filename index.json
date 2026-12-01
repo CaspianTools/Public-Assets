@@ -2,6 +2,20 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-office/release-notes/1.244/1.244.0.md",
+      "folder": "caspian-office",
+      "product": "Caspian Office",
+      "title": "Split PDF: split every N pages, by page ranges or at cut points",
+      "date": "2026-12-01",
+      "type": "release",
+      "version": "1.244.0",
+      "social": true,
+      "summary": "Split PDF no longer just splits every page. Choose how: every N pages, exact page ranges, or cut points, and see the files you will get before you split.",
+      "body": "![](https://caspiantoolbox.com/release/v1.244.0.png)\n\nSplit PDF no longer just splits every page. Choose how: every N pages, exact page ranges, or cut points, and see the files you will get before you split.\n\n- **New — Three ways to split.** Every N pages (with 5, 10, 25, 50 and 100 presets), ranges like 1-24, 25-27, 30, or cut points like 24, 27. The page grid is still there as the Visual tab.\n- **New — See it first.** A summary shows how many files you get, where each one falls in the document, and the pages and approximate size of each.\n- **New — Progress and per-file downloads.** Watch each file being written, then download one file or everything as a ZIP.\n\nCut a PDF exactly how you need it, in your browser. Your files never leave your device.\n\n🔗 Live: https://caspiantoolbox.com/tool/split-pdf/\n📝 Changelog: https://caspiantoolbox.com/changelog\n\n---\n\n## Full changes\n\n### Added\n- Choose how to split. Split PDF now has tabs for Every N pages (with 5, 10, 25, 50 and 100 presets), exact Ranges like 1-24, 25-27, 30, and cut points At pages like 24, 27. The click-the-scissors page grid is still there as the Visual tab, and cut points carry over between tabs.\n- See the result before you split. A summary shows how many files you will get, a bar of where each one falls in the document, and the first few files with their pages and approximate size. Wrong page numbers are explained in plain words.\n- Progress and per-file downloads. A progress bar shows each file being written, then you can download any single file or everything as a ZIP.\n\n### Changed\n- The buttons are normal-sized, and \"+ New PDF\" is now \"Choose another PDF\" in the action row.\n\n## Get it\n\n- Web: https://caspiantoolbox.com\n- Workspace (installable app): https://caspiantoolbox.com/app/",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-office/release-notes/1.244/1.244.0.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-office/release-notes/1.244/1.244.0.md"
+    },
+    {
       "id": "caspian-office/release-notes/1.243/1.243.1.md",
       "folder": "caspian-office",
       "product": "Caspian Office",
