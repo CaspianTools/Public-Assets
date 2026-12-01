@@ -4,6 +4,7 @@ One file per release, grouped by minor version, newest first. The full history i
 
 | Version | Date | Headline |
 |---|---|---|
+| [1.244.0](1.244/1.244.0.md) | 2026-12-01 | Split PDF: split every N pages, by page ranges or at cut points |
 | [1.243.1](1.243/1.243.1.md) | 2026-12-01 | Compress PDF: calmer level cards and a tidier action row |
 | [1.243.0](1.243/1.243.0.md) | 2026-11-30 | Compress PDF shows the result before you compress, with a progress bar |
 | [1.242.3](1.242/1.242.3.md) | 2026-11-29 | Caspian Office is now also at caspiantoolbox.com |
