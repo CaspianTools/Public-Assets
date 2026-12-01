@@ -2,6 +2,20 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-office/release-notes/1.243/1.243.1.md",
+      "folder": "caspian-office",
+      "product": "Caspian Office",
+      "title": "Compress PDF: calmer level cards and a tidier action row",
+      "date": "2026-12-01",
+      "type": "release",
+      "version": "1.243.1",
+      "social": true,
+      "summary": "Compress PDF got a cleaner look. The three level cards start in one neutral colour and light up when you hover or choose one, and the buttons are back to a normal size.",
+      "body": "![](https://caspiantoolbox.com/release/v1.243.1.png)\n\nCompress PDF got a cleaner look. The three level cards start in one neutral colour and light up when you hover or choose one, and the buttons are back to a normal size.\n\n- **Improved — Calmer level cards.** Light, Medium and Strong take their own colour only on hover and when selected, with a tick on your choice.\n- **Improved — Tidier buttons.** Compress is a regular button, and \"+ New PDF\" now lives in the action row as \"Choose another PDF\".\n- **Fixed — Wording.** One-page files read \"1 page\", and \"Little or no saving\" appears once for the level you picked.\n\nSame free, private, in-browser tools. Your files never leave your device.\n\n🔗 Live: https://caspiantoolbox.com/tool/compress-pdf/\n📝 Changelog: https://caspiantoolbox.com/changelog\n\n---\n\n## Full changes\n\n### Changed\n- Calmer level cards. The Light, Medium and Strong cards now start in one neutral colour. Each takes its own colour when you hover it and when you select it, with a tick on the chosen one.\n- Tidier buttons. The Compress button is a normal-sized button instead of a bar across the whole page. \"+ New PDF\" moved from the top into the action row as \"Choose another PDF\".\n\n### Fixed\n- Wording for one page. A one-page file now reads \"1 page\" instead of \"1 pages\", and \"Little or no saving\" shows once for the chosen level instead of on every card.\n\n## Get it\n\n- Web: https://caspiantoolbox.com\n- Workspace (installable app): https://caspiantoolbox.com/app/",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-office/release-notes/1.243/1.243.1.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-office/release-notes/1.243/1.243.1.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-11-30-sendhaste-2-106-send-again.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
