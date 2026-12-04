@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspiantools/updates/2026/2026-12-04-connect-ai-tools-to-build-your-flows.md",
+      "folder": "caspiantools",
+      "product": "Caspian Tools Workspace",
+      "title": "Connect an AI tool to build and review your flows",
+      "date": "2026-12-04",
+      "type": "feature",
+      "social": true,
+      "summary": "You can now let an AI tool such as Claude Code work in your workspace. In Settings, open Connect AI, create an access token, choose whether it covers the whole workspace or one project and whether it may only read or also write, and paste it into the tool. The AI can then read your flows, draw new ones and update existing ones while keeping your layout, colours and comments. Comment on a shape and…",
+      "body": "You can now let an AI tool such as Claude Code work in your workspace. In Settings, open Connect AI, create an access token, choose whether it covers the whole workspace or one project and whether it may only read or also write, and paste it into the tool. The AI can then read your flows, draw new ones and update existing ones while keeping your layout, colours and comments. Comment on a shape and ask the AI to fix it: it can answer and resolve the comment, marked with an AI label. Tasks, notes and the rest of the workspace will follow.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspiantools/updates/2026/2026-12-04-connect-ai-tools-to-build-your-flows.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-04-connect-ai-tools-to-build-your-flows.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-02-sendhaste-2-108-new-replies.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
