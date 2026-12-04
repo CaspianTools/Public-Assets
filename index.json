@@ -15,6 +15,19 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-04-mockups-in-every-project.md"
     },
     {
+      "id": "caspiantools/updates/2026/2026-12-04-mockup-board-hand-tool-and-copy-for-ai.md",
+      "folder": "caspiantools",
+      "product": "Caspian Tools Workspace",
+      "title": "Mockup board gets a hand tool, a collapsible comments panel and Copy for AI",
+      "date": "2026-12-04",
+      "type": "feature",
+      "social": false,
+      "summary": "The zoom toolbar on a mockup page now stays in view while you scroll, and a new Hand tool lets you drag the board around. The Comments panel can be folded away to the right to give the screens more room. The new Copy for AI button copies a short message for your connected AI tool, so it reads the open comments and works through them.",
+      "body": "The zoom toolbar on a mockup page now stays in view while you scroll, and a new Hand tool lets you drag the board around. The Comments panel can be folded away to the right to give the screens more room. The new Copy for AI button copies a short message for your connected AI tool, so it reads the open comments and works through them.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspiantools/updates/2026/2026-12-04-mockup-board-hand-tool-and-copy-for-ai.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-04-mockup-board-hand-tool-and-copy-for-ai.md"
+    },
+    {
       "id": "caspiantools/updates/2026/2026-12-04-connect-ai-tools-to-build-your-flows.md",
       "folder": "caspiantools",
       "product": "Caspian Tools Workspace",
