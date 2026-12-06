@@ -2,6 +2,20 @@
   "version": 1,
   "items": [
     {
+      "id": "script-caspian-store/release-notes/15.4/15.4.1.md",
+      "folder": "script-caspian-store",
+      "product": "Caspian Store",
+      "title": "Every change is now tested in a real browser",
+      "date": "2026-12-06",
+      "type": "release",
+      "version": "15.4.1",
+      "social": true,
+      "summary": "Every proposed change to Caspian Store now gets clicked through in a real browser before it can ship, so problems with browsing, the cart, sign-in or checkout are caught before they reach your store.",
+      "body": "Every proposed change to Caspian Store now gets clicked through in a real browser before it can ship, so problems with browsing, the cart, sign-in or checkout are caught before they reach your store.\n\n- 🛒 Home page, product page, add to cart, and the cart itself\n- 🔐 Sign-in, including a wrong password being refused\n- 📦 Guest checkout all the way to a placed cash-on-delivery order\n- 🧪 Runs against a made-up test shop, never a real store or payment account\n\nNothing changes in your store: no upgrade steps.\n\n`npm install github:CaspianTools/script-caspian-store#v15.4.1`\n\nhttps://github.com/CaspianTools/script-caspian-store\n\n---\n\n## Full changes\n\n\n### Added\n\n- **Playwright browser tests** (`npm run test:e2e:setup`, then `npm run test:e2e`): the storefront clicked through in Chromium against the Firebase Auth and Firestore emulators with a made-up shop and shopper. Covered: the home page and a product page load; add to cart and see the cart; the sign-in page renders, a shopper signs in, a wrong password is refused; a guest checks out up to \"Continue to payment\" and places a cash-on-delivery order. The library is packed and installed into a minimal Next.js test site (`tests/e2e/site`), exactly as a consumer installs it. No real project, key or payment provider is used.\n- **CI:** the `Browser tests` workflow runs them on every pull request and keeps the report and traces when they fail.\n\n### Known issue\n\n- A cash-on-delivery, bank-transfer or cheque order fails when the shopper leaves **Phone** or **Order notes** blank: the checkout sends those fields as `undefined`, which Firestore refuses. Stripe checkout is unaffected. A browser test marks this as an expected failure until it is fixed ([#184](https://github.com/CaspianTools/caspian-store/issues/184)).\n\n### No consumer action required\n\nTest tooling and CI only: `@playwright/test` is a dev dependency and nothing in `dist/` changed.\n\n## Get it\n\n- GitHub Release: https://github.com/CaspianTools/script-caspian-store/releases/tag/v15.4.1",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/script-caspian-store/release-notes/15.4/15.4.1.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/script-caspian-store/release-notes/15.4/15.4.1.md"
+    },
+    {
       "id": "caspiantools/updates/2026/2026-12-06-privacy-policy-where-workspace-data-is-stored.md",
       "folder": "caspiantools",
       "product": "Caspian Tools Workspace",
