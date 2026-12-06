@@ -358,6 +358,20 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-11-20-sendhaste-2-100-daily-limit-per-domain.md"
     },
     {
+      "id": "caspian-notes/release-notes/1.4/1.4.10.md",
+      "folder": "caspian-notes",
+      "product": "Caspian Notes",
+      "title": "The reconnect fix from 1.4.9, now on the stores",
+      "date": "2026-11-20",
+      "type": "release",
+      "version": "1.4.10",
+      "social": true,
+      "summary": "1.4.9 was released on GitHub but never reached the VS Code Marketplace or Open VSX. 1.4.10 is the same extension, published.",
+      "body": "1.4.9 was released on GitHub but never reached the VS Code Marketplace or Open VSX. 1.4.10 is the same extension, published.\n\n- 🔔 Sync stops and offers **Reconnect** when caspiantools.com refuses the pairing, instead of failing quietly every 15 seconds (from 1.4.9)\n- 🛡️ The front-matter parser's security update (from 1.4.9)\n- 📝 Developer instructions only in this version; nothing else in the extension changed\n\nYour notes stay yours: local first, synced only when you say so.\n\nhttps://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-notes\n\n---\n\n## Full changes\n\n### Changed\n- **Owner actions are GitHub issues in the standard layout, each linking the session that asked** (owner, 20 Nov 2026). Developer instructions only; no change to the extension.\n\n## Get it\n\n- VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-notes\n- Open VSX: https://open-vsx.org/extension/CaspianTools/caspian-notes",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-notes/release-notes/1.4/1.4.10.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-notes/release-notes/1.4/1.4.10.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-11-19-sendhaste-2-98-faster-pages-and-search-as-you-type.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
