@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-postman/updates/2026/2026-12-06-sendhaste-2-120-1-bounce-spam-blocks.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.120.1 — Spam refusals counted as blocks on the Bounces page",
+      "date": "2026-12-06",
+      "type": "fix",
+      "social": false,
+      "summary": "When a receiving server refuses your email as spam, or lists the sending server as a suspicious source, the Bounces page now counts it as blocked instead of \"Refused by the recipient's server\". Such a bounce also no longer marks the recipient's address as undeliverable, since the address itself isn't the problem.",
+      "body": "When a receiving server refuses your email as spam, or lists the sending server as a suspicious source, the Bounces page now counts it as blocked instead of \"Refused by the recipient's server\".\nSuch a bounce also no longer marks the recipient's address as undeliverable, since the address itself isn't the problem.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-06-sendhaste-2-120-1-bounce-spam-blocks.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-06-sendhaste-2-120-1-bounce-spam-blocks.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-05-sendhaste-2-113-1-bounce-reasons.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
