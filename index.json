@@ -279,6 +279,20 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-11-20-quick-add-buttons-stay-in-view.md"
     },
     {
+      "id": "caspian-taskmaster/release-notes/1.31/1.31.6.md",
+      "folder": "caspian-taskmaster",
+      "product": "Caspian Taskmaster",
+      "title": "The 1.31.4 sync fix and the store-sized icon, now published",
+      "date": "2026-11-20",
+      "type": "release",
+      "version": "1.31.6",
+      "social": true,
+      "summary": "1.31.4 and 1.31.5 never reached the Marketplace: the first had an icon the store refused, the second was fixed but not uploaded. 1.31.6 is that same build, published.",
+      "body": "1.31.4 and 1.31.5 never reached the Marketplace: the first had an icon the store refused, the second was fixed but not uploaded. 1.31.6 is that same build, published.\n\n- 🔔 Sync stops and offers **Reconnect** when caspiantools.com refuses the pairing, instead of retrying every 15 seconds (from 1.31.4)\n- 🖼️ A 512-pixel icon the Marketplace accepts (from 1.31.5)\n- 📝 Developer instructions only in this version; nothing else in the extension changed\n\nYour issue tracker belongs where your code lives.\n\nhttps://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-taskmaster\n\n---\n\n## Full changes\n\n### Changed\n- **Owner actions are GitHub issues in the standard layout, each linking the session that asked** (owner, 20 Nov 2026). Developer instructions only; no change to the extension.\n\n## Get it\n\n- VS Code Marketplace: https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-taskmaster\n- Open VSX: https://open-vsx.org/extension/CaspianTools/caspian-taskmaster",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-taskmaster/release-notes/1.31/1.31.6.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-taskmaster/release-notes/1.31/1.31.6.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-11-20-sendhaste-2-98-2-settings-section-column.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
