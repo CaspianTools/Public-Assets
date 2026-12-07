@@ -15,6 +15,19 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md"
     },
     {
+      "id": "caspian-postman/updates/2026/2026-12-07-sendhaste-2-123-labels-everywhere.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.123.0 — Labels in search, in Compose and on autopilot",
+      "date": "2026-12-07",
+      "type": "release",
+      "social": true,
+      "summary": "Type label: in the search bar to search one label: it suggests your labels as you type. In an open email, open Label as and choose Always label mail from this sender: new mail from that address gets the label, and so do their earlier emails. Compose now has a Label as button: the email you send gets the labels you pick, and so do the replies to it. Labels also have 24 colours now: twelve colours,…",
+      "body": "Type **label:** in the search bar to search one label: it suggests your labels as you type.\nIn an open email, open **Label as** and choose **Always label mail from this sender**: new mail from that address gets the label, and so do their earlier emails.\nCompose now has a **Label as** button: the email you send gets the labels you pick, and so do the replies to it.\nLabels also have 24 colours now: twelve colours, each light or solid.\nMore in the help center: https://sendhaste.com/en/help/labels-rules",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-07-sendhaste-2-123-labels-everywhere.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-07-sendhaste-2-123-labels-everywhere.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-07-sendhaste-2-122-labels-sidebar.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
