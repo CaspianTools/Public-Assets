@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md",
+      "folder": "caspiantools",
+      "product": "Caspian Tools Workspace",
+      "title": "Mockups from all your projects, in the main menu",
+      "date": "2026-12-07",
+      "type": "feature",
+      "social": false,
+      "summary": "The main menu now has a Mockups item, just below Flows. It lists the mockup pages of every project you are in, newest first, with search and filters for project and status. Each page still opens inside its own project, and only that project's members can see it.",
+      "body": "The main menu now has a Mockups item, just below Flows. It lists the mockup pages of every project you are in, newest first, with search and filters for project and status. Each page still opens inside its own project, and only that project's members can see it.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md"
+    },
+    {
       "id": "script-caspian-store/release-notes/15.4/15.4.1.md",
       "folder": "script-caspian-store",
       "product": "Caspian Store",
