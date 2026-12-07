@@ -15,6 +15,19 @@
       "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md"
     },
     {
+      "id": "caspian-postman/updates/2026/2026-12-07-sendhaste-2-122-labels-sidebar.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.122.0 — Unread counts, quick options and your own order for labels",
+      "date": "2026-12-07",
+      "type": "release",
+      "social": true,
+      "summary": "Each label in the sidebar now shows how many unread emails it has. Point at a label and click ⋮ to mark all its emails as read, rename or recolour it, delete it, or choose whether it always shows, shows only when it has unread mail, or hides under More. With a mouse, drag emails from the list onto a label to label them, and click a label on any email to see everything with that label. On Edit labe…",
+      "body": "Each label in the sidebar now shows how many unread emails it has.\nPoint at a label and click ⋮ to mark all its emails as read, rename or recolour it, delete it, or choose whether it always shows, shows only when it has unread mail, or hides under **More**.\nWith a mouse, drag emails from the list onto a label to label them, and click a label on any email to see everything with that label.\nOn **Edit labels**, the new **Order and sidebar** section lets you drag your labels into the order you want; the sidebar and the **Label as** menu follow it.\nMore in the help center: https://sendhaste.com/en/help/labels-rules",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-07-sendhaste-2-122-labels-sidebar.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-07-sendhaste-2-122-labels-sidebar.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-07-sendhaste-2-121-label-menu.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
