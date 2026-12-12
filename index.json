@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-postman/updates/2026/2026-12-12-sendhaste-2-124-template-builder.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.124.0 — A roomier template builder, with new blocks",
+      "date": "2026-12-12",
+      "type": "release",
+      "social": true,
+      "summary": "The template builder has a new layout: the blocks stay on the left, and the block you click opens its settings on the right. Hide either panel to give the email more room. Point between two blocks and click + to add a block right there. Two new blocks: Section box, a coloured box with rounded corners for an offer or a highlight, and List, with dots, numbers, ticks or arrows. Layers shows every blo…",
+      "body": "The template builder has a new layout: the blocks stay on the left, and the block you click opens its settings on the right. Hide either panel to give the email more room.\nPoint between two blocks and click **+** to add a block right there.\nTwo new blocks: **Section box**, a coloured box with rounded corners for an offer or a highlight, and **List**, with dots, numbers, ticks or arrows.\n**Layers** shows every block in order: click one to select it, or drag it to move it. You can also copy a block and paste it into another template.\nMore in the help center: https://sendhaste.com/en/help/templates-groups",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-12-sendhaste-2-124-template-builder.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-12-sendhaste-2-124-template-builder.md"
+    },
+    {
       "id": "caspiantools/updates/2026/2026-12-07-mockups-in-the-main-menu.md",
       "folder": "caspiantools",
       "product": "Caspian Tools Workspace",
