@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mockups</title>
-<!-- Mockup Assistant, page template 1.0.0, from https://caspiantools.com/skills/mockup-assistant
+<!-- Mockup Assistant, page template 1.1.0, from https://caspiantools.com/skills/mockup-assistant
      Change three things: the title, the pages (THE PAGES) and the MOCKUPS block under them.
      Everything after THE ENGINE is the reviewing part. Leave it as it is. -->
 <style>
@@ -104,7 +104,7 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 #side #side-l>li:has(ol){background:var(--soft);padding-bottom:6px;margin:6px 0}
 #side a{display:flex;gap:11px;align-items:center;padding:7px 10px 7px 7px;border-radius:14px;color:var(--k-ink);text-decoration:none;transition:background .15s}
 #side #side-l>li>a:hover{background:var(--soft)}#side #side-l>li:has(ol)>a:hover{background:none}
-#side #side-l>li>a>b{flex:none;align-self:flex-start;width:30px;height:30px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:13.5px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--k-ink2);transition:background .2s,color .2s}
+#side #side-l>li>a>b{flex:none;align-self:flex-start;min-width:30px;padding:0 6px;box-sizing:border-box;height:30px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:13.5px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--k-ink2);transition:background .2s,color .2s}
 #side #side-l>li>a:hover>b{background:var(--soft2);color:var(--k-ink)}
 #side #side-l>li>a[aria-current=page]>b{background:var(--k-pri);color:var(--k-on)}
 #side a>span:not(.w){flex:1;min-width:0;text-wrap:pretty}
@@ -319,10 +319,10 @@ window.MOCKUPS={
   var pages=[].slice.call(document.querySelectorAll('.pg')),caps={};
   pages.forEach(function(pg){
     var n=pg.dataset.page,h=pg.querySelector('h1'),l=pg.querySelector('.lede');
-    INFO[n]={t:h.textContent.replace(/^\s*\d+\s*/,'').trim(),w:l?l.textContent.trim():'',s:SUGGEST[n]};SEQ.push(n);
+    INFO[n]={t:h.textContent.replace(/^\s*[A-Z]{0,3}\d+\s*/,'').trim(),w:l?l.textContent.trim():'',s:SUGGEST[n]};SEQ.push(n);
     pg.querySelectorAll('.cap,.rd-cap').forEach(function(c){
-      var m=c.textContent.match(/\d+(?:\.\d+)+/);if(!m)return;var k=m[0],hd=c.querySelector('h2,h3'),p=c.querySelector('p');
-      INFO[k]={t:hd.textContent.replace(/^\s*(Mockup\s+)?[\d.]+\s*·\s*/,'').trim(),w:p?p.textContent.trim():'',s:SUGGEST[k],m:1};caps[k]=c;SEQ.push(k);
+      var m=c.textContent.match(/(?:\b[A-Z]{1,3})?\d+(?:\.\d+)+/);if(!m)return;var k=m[0],hd=c.querySelector('h2,h3'),p=c.querySelector('p');
+      INFO[k]={t:hd.textContent.replace(/^\s*(Mockup\s+)?[A-Z]{0,3}[\d.]+\s*·\s*/,'').trim(),w:p?p.textContent.trim():'',s:SUGGEST[k],m:1};caps[k]=c;SEQ.push(k);
       (POINTS[k]||[]).forEach(function(q,i){var j=k+' point '+(i+1);INFO[j]={t:q[1],w:q[2],s:q[3],sel:q[0],of:k,i:i+1};SEQ.push(j)});
     });
   });
@@ -332,7 +332,7 @@ window.MOCKUPS={
   function link(root){
     var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),a=[],t;while(t=w.nextNode())if(!t.parentElement.closest('.nb'))a.push(t);
     a.forEach(function(t){
-      var re=/(\bpage )(\d+)\b(?!\.\d)|(?<![\w.$])\d+(?:\.\d+)+(?![\w]|\.\d)/g,s=t.data,i=0,m,f=document.createDocumentFragment(),hit=false;
+      var re=/(\bpage )([A-Z]{0,3}\d+)\b(?!\.\d)|(?<![\w.$])[A-Z]{0,3}\d+(?:\.\d+)+(?![\w]|\.\d)/g,s=t.data,i=0,m,f=document.createDocumentFragment(),hit=false;
       while(m=re.exec(s)){var n=m[2]||m[0];if(!INFO[n])continue;hit=true;f.append(s.slice(i,m.index)+(m[1]||''),btn(n));i=m.index+m[0].length}
       if(hit){f.append(s.slice(i));t.replaceWith(f)}
     });
@@ -367,11 +367,11 @@ window.MOCKUPS={
   if(document.fonts)document.fonts.ready.then(soon);
 
   /* 4. Pages: the list on the left (a menu on small screens), one page shown at a time. */
-  var side=$('side'),list=$('side-l'),page='1',TOP=pages.map(function(p){return p.dataset.page}).sort(function(a,b){return a-b});
+  var side=$('side'),list=$('side-l'),TOP=pages.map(function(p){return p.dataset.page}).sort(function(a,b){return a.localeCompare(b,'en',{numeric:true})}),page=TOP[0];
   function said(n){return !!(ANS[n]&&ANS[n].decision)}
   /* One pick settles a page: as soon as one mockup is approved, the other options of that page are [Old], greyed out,
      cannot be used, and their numbers are plain text. Pages in FREE hold separate ideas, not options, so each of theirs is decided alone. */
-  function chosen(p){var a=ANS[p];return QUESTIONS[p]&&a&&a.decision==='picked'?((a.pick||'').match(/\d+(?:\.\d+)+/)||['-'])[0]:''}
+  function chosen(p){var a=ANS[p];return QUESTIONS[p]&&a&&a.decision==='picked'?((a.pick||'').match(/(?:\b[A-Z]{1,3})?\d+(?:\.\d+)+/)||['-'])[0]:''}
   function appr(n){return said(n)?ANS[n].decision==='approved':(STATUS[n]||[])[0]==='approved'||chosen(pageOf(n))===n}
   function winner(p){return FREE[p]?'':SEQ.find(function(k){return INFO[k].m&&pageOf(k)===p&&appr(k)})||''}
   function ST(n){
@@ -424,7 +424,7 @@ window.MOCKUPS={
   function show(n){page=n;pages.forEach(function(p){p.hidden=p.dataset.page!==n});apply();menu();size();soon()}
   function route(){
     var h=location.hash.slice(1),k=h[0]==='m'?SEQ.find(function(n){return key(n)===h.slice(1)}):null,n=k?pageOf(k):h.slice(1),was=page;
-    if(TOP.indexOf(n)<0)n='1';if(cur&&pageOf(cur)!==n)shut();show(n);side.removeAttribute('data-open');$('side-t').setAttribute('aria-expanded','false');
+    if(TOP.indexOf(n)<0)n=TOP[0];if(cur&&pageOf(cur)!==n)shut();show(n);side.removeAttribute('data-open');$('side-t').setAttribute('aria-expanded','false');
     if(k&&!vis(k))setOnly(false);
     if(k)MAIN[k].scrollIntoView({block:'center'});else if(was!==n)scrollTo(0,0);
   }

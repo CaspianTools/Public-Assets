@@ -26,6 +26,7 @@ For a Desktop and Phone switch, add to the page a `<div role="group" aria-label=
 - Pages are 1, 2, 3 in the order they were made. Mockups are 2.1, 2.2. A variation of 2.1 is 2.1.1.
 - Single changes on a drawing are points: 1, 2, 3 on the spot, written "2.1 point 3".
 - Numbers are permanent. Never reuse, reorder or renumber them. A new one takes the next number.
+- A project that already numbers its mockups with letters, such as M001 and M001.2, keeps them as they are. The page understands up to three capital letters in front.
 - Always give the link and the numbers when you ask the user to look at something.
 
 ## 3. The popup
@@ -63,3 +64,12 @@ Read the saved answers before any work on a mockup, when an answer is sent, and 
 `n` is `2`, `2.1` or `2.1 point 3`. `pick` is the ready answer that was chosen. Act on each answer by its number, then update the statuses in the same publish. Never overwrite or delete the user's answers. Two more documents there are not answers: `sent` (the last time Send was pressed) and `look` (the chosen style).
 
 Build only what is approved. An answer of Other, or a comment that asks for a change, is not an approval.
+
+## 8. Move an older mockup page in
+
+When the project has mockups on a canvas, a review page or a page without these popups, move them here the next time you work on them.
+
+1. Keep the same link if the old page can hold this one. If not, make the new page once and put its link where the project keeps the old one.
+2. Keep every number, title, status and point. Redraw each mockup as a working drawing; use a picture only for a record nobody will change.
+3. Copy the user's saved answers and comments into `answers` under the same numbers, word for word, with their dates. Read them back and compare the count.
+4. Leave the old page as it is, as the record. Never delete it or its answers.
