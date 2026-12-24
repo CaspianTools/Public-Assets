@@ -12,6 +12,11 @@
       "name": "mockup-assistant",
       "description": "Claude draws your mockups on one page with a number on everything. Click a number, then approve it, decline it or say what to change.",
       "source": "./caspiantools/plugins/mockup-assistant"
+    },
+    {
+      "name": "play-store-manager",
+      "description": "Claude takes your Android app from finished code to live on Google Play, and keeps its store page, reviews and Google's rules in check between releases.",
+      "source": "./caspiantools/plugins/play-store-manager"
     }
   ]
 }
