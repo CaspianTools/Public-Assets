@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mockups</title>
-<!-- Mockup Assistant, page template 1.2.0, from https://caspiantools.com/skills/mockup-assistant
+<!-- Mockup Assistant, page template 1.3.0, from https://caspiantools.com/skills/mockup-assistant
      Change three things: the title, the pages (THE PAGES) and the MOCKUPS block under them.
      Everything after THE ENGINE is the reviewing part. Leave it as it is. -->
 <style>
@@ -80,11 +80,12 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 .snd{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:15;display:grid;gap:10px;justify-items:end;font:15px/1.4 var(--k-font);pointer-events:none}
 .snd>*{pointer-events:auto}
 /* the dock: a list of your answers, and Send */
-.dock{display:flex;align-items:center;gap:4px;padding:5px;border:1px solid var(--k-line);border-radius:28px;background:var(--k-panel);box-shadow:0 6px 24px rgba(0,0,0,.16)}
+.dock{display:flex;align-items:center;gap:2px;padding:5px;border:1px solid var(--k-line);border-radius:28px;background:var(--k-panel);box-shadow:0 6px 24px rgba(0,0,0,.16)}
 .dock button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:0;border-radius:22px;font:600 15px var(--k-font);cursor:pointer}
 .dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.dock .ls{position:relative;min-width:48px;padding:0 12px;background:none;color:var(--k-ink)}.dock .ls:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--k-ink) 8%,var(--k-panel))}.dock .ls svg{stroke-width:2.1}
+.dock .ls{position:relative;min-width:48px;padding:0 12px;background:none;color:var(--k-ink)}.dock .ls:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--k-ink) 8%,var(--k-panel))}.dock .ls svg{stroke-width:2.1}.dock .cm svg{stroke-width:1.8}
 .dock .ls i{min-width:22px;height:22px;box-sizing:border-box;padding:0 6px;border-radius:11px;background:var(--k-tint);color:var(--k-prt);font:600 12.5px/22px var(--k-font);text-align:center;font-variant-numeric:tabular-nums}
+.dock .cm i{background:color-mix(in srgb,var(--k-ink) 8%,var(--k-panel));color:var(--k-ink)}
 #ask-s{padding:0 14px 0 18px;background:var(--k-pri);color:var(--k-on)}#ask-s:not(:disabled):hover{background:color-mix(in srgb,var(--k-pri) 90%,#000)}
 #ask-s:disabled{background:color-mix(in srgb,var(--k-ink) 6%,var(--k-panel));color:var(--k-ink2);cursor:default}
 .snd button:focus-visible{outline:2px solid var(--k-pri);outline-offset:2px}
@@ -169,6 +170,8 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 .rv[data-side=sheet]{border-radius:var(--k-r2) var(--k-r2) 0 0;border-width:1px 0 0}
 .rv header{display:flex;gap:10px;align-items:center}
 .rv header div{flex:1;min-width:0}
+/* the dotted line from a moved popup to its number */
+.tie{position:fixed;inset:0;width:100%;height:100%;z-index:49;pointer-events:none}.tie path{fill:none;stroke:var(--k-pri);stroke-width:2.2;stroke-dasharray:.5 7;stroke-linecap:round}.tie circle{fill:var(--k-pri)}
 /* hold the top of the popup to move it */
 #rv header{position:relative;margin:-16px -18px 0;padding:22px 18px 0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}#rv header::before{content:"";position:absolute;left:50%;top:8px;width:36px;height:4px;margin-left:-18px;border-radius:2px;background:var(--k-line)}#rv header:hover::before{background:var(--k-edge)}#rv.mv{box-shadow:0 18px 44px rgba(0,0,0,.24)}#rv.mv header{cursor:grabbing}
 .rv h2{margin:0;font-size:16px;line-height:1.3;font-weight:600;display:flex;gap:10px;align-items:center}
@@ -195,11 +198,14 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 .rv .mic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
 .rv .hint{font-size:13.5px;margin-top:5px;color:var(--k-ink2)}.rv .hint:empty,.rv .st:empty{display:none}
 .rv .st{font-size:13.5px;color:var(--k-ink2)}.rv .st.bad{color:var(--k-ink);font-weight:600}
-.rv .un{min-height:36px;border:0;padding:0;color:var(--k-ink2);font-weight:400;font-size:14px;text-decoration:underline;justify-self:start;background:none}
+.rv .sv{display:flex;align-items:center;gap:8px;min-height:36px}.rv .sv:has(.st:empty):has(.un[hidden]){display:none}.rv .sv .st{flex:1;min-width:0}
+.rv .un{flex:none;position:relative;width:36px;min-height:36px;margin-left:auto;padding:0;border:0;border-radius:18px;background:none;color:var(--k-ink2);display:grid;place-items:center}.rv .un::before{content:"";position:absolute;inset:-4px}.rv .un:hover{background:var(--k-bg);color:var(--k-ink)}.rv .un svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* the labels are quieter than the text under them */
+#rv :is(h3,label){font-weight:400}
 .rv [hidden]{display:none!important}
 .rv footer{display:flex;align-items:center;gap:8px;padding:4px 8px;border-top:1px solid var(--k-line)}
 .rv footer span{flex:1;text-align:center;font-size:14px;color:var(--k-ink2);font-variant-numeric:tabular-nums}
-.rv footer button{width:48px;padding:0;border:0;font-size:19px;font-weight:400}
+.rv footer button{width:48px;padding:0;border:0;display:grid;place-items:center}.rv footer svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 body.sheet{padding-bottom:70dvh}
 /* filled answer buttons: Approve in the main color, Decline in red, Other in grey (a setting) */
 :root{--k-red:#a83a30;--k-red2:#f8e5e2}
@@ -246,7 +252,7 @@ body.sheet{padding-bottom:70dvh}
 </section>
 <div class="snd" id="snd"><p id="ask-m" role="status"></p>
   <section class="out" id="out" aria-labelledby="out-h" hidden><header><h2 id="out-h">Your answers</h2><button type="button" id="out-x" aria-label="Close">×</button></header><div class="ob" id="out-l"></div></section>
-  <div class="dock" id="dock"><button type="button" class="ls" id="out-b" aria-expanded="false" aria-controls="out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></svg><i id="out-n" hidden></i></button><button type="button" id="ask-s" disabled><span id="ask-t">Send</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
+  <div class="dock" id="dock"><button type="button" class="ls cm" id="com-b" aria-expanded="false" aria-controls="out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5c-1.2 0-2.4-.3-3.4-.8L4 19.5l1.4-4.6A7.5 7.5 0 1 1 20 11.5z"/></svg><i id="com-n" hidden></i></button><button type="button" class="ls" id="out-b" aria-expanded="false" aria-controls="out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></svg><i id="out-n" hidden></i></button><button type="button" id="ask-s" disabled><span id="ask-t">Send</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
 </div>
 
 <!-- THE PAGES. One .pg per screen or element, numbered in the order they were made. Inside it, one .opt per mockup: a caption
@@ -293,6 +299,7 @@ window.MOCKUPS={
 </script>
 
 <!-- THE ENGINE -->
+<svg class="tie" id="tie" aria-hidden="true" hidden><path/><circle r="4.5"/></svg>
 <dialog class="rv" id="rv" aria-labelledby="rv-h2"><i class="arw" id="rv-a"></i><div class="in" id="rv-in">
   <div class="bd" id="rv-bd">
     <header><div><h2 id="rv-h2"><b id="rv-n"></b><span><small id="rv-l"></small><span id="rv-t"></span></span></h2></div><button type="button" class="x" id="rv-x" aria-label="Close">×</button></header>
@@ -303,10 +310,9 @@ window.MOCKUPS={
       <button type="button" class="mic" id="rv-m" aria-pressed="false" aria-label="Speak your comment" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></div>
       <p class="hint" id="rv-h" aria-live="polite"></p></section>
     <div class="three" id="rv-3"><button type="button" class="ok" id="rv-ok" aria-pressed="false">Approve</button><button type="button" class="no" id="rv-no" aria-pressed="false">Decline</button><button type="button" class="ot" id="rv-ot" aria-pressed="false">Other</button></div>
-    <p class="st" id="rv-st" role="status"></p>
-    <button type="button" class="un" id="rv-un" hidden>Remove my answer</button>
+    <div class="sv"><p class="st" id="rv-st" role="status"></p><button type="button" class="un" id="rv-un" aria-label="Reset my answer" title="Reset my answer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5v5h5M5 10a7.5 7.5 0 1 1-.6 4"/></svg></button></div>
   </div>
-  <footer><button type="button" id="rv-p" aria-label="Previous number">←</button><span id="rv-k"></span><button type="button" id="rv-q" aria-label="Next number">→</button></footer>
+  <footer><button type="button" id="rv-p" aria-label="Previous number"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span id="rv-k"></span><button type="button" id="rv-q" aria-label="Next number"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></footer>
 </div></dialog>
 <dialog class="rv cfg" id="cfg" aria-labelledby="cfg-h"><div class="in"><div class="bd">
   <header><div><h2 id="cfg-h">Settings</h2></div><button type="button" class="x" id="cfg-x" aria-label="Close">×</button></header>
@@ -446,7 +452,7 @@ window.MOCKUPS={
       p.querySelectorAll('.rd-head').forEach(function(h){var e=h.nextElementSibling,any=false,seen=false;while(e&&!e.matches('.rd-head,.foot')){e.querySelectorAll('.cap,.rd-cap').forEach(function(c){seen=true;if(!c.parentElement.classList.contains('k-off'))any=true});e=e.nextElementSibling}h.classList.toggle('k-off',seen&&!any)})});
     soon()}
   function setOnly(v){only=v;try{localStorage.setItem('mockups-approved-only',v?'1':'0')}catch(e){}if(cur&&dlg.open&&!vis(cur))shut();apply();menu()}
-  sw.onclick=function(){if(!only&&(flt==='wait'||flt==='com')){filter('all')}setOnly(!only)};
+  sw.onclick=function(){if(!only&&flt==='wait'){filter('all')}setOnly(!only)};
   function show(n){page=n;pages.forEach(function(p){p.hidden=p.dataset.page!==n});apply();menu();size();soon()}
   function route(){
     var h=location.hash.slice(1),k=h[0]==='m'?SEQ.find(function(n){return key(n)===h.slice(1)}):null,n=k?pageOf(k):h.slice(1),was=page;
@@ -463,10 +469,23 @@ window.MOCKUPS={
   /* 5. The popup stands to the right or left of its number. On a narrow screen it is a sheet at the bottom and the number stays above it. */
   /* MOVED holds where the viewer dragged the popup. It stays there until it closes or another number opens. */
   var MOVED=null;
+  /* A dotted line joins a moved popup to the number it is about. */
+  function tie(){
+    var t=$('tie'),a=MOVED&&MOVED.h==null&&anchor&&dlg.open&&anchor.getBoundingClientRect(),b=dlg.getBoundingClientRect();
+    if(!a||!a.width){t.setAttribute('hidden','');return}
+    var ax=a.left+a.width/2,ay=a.top+a.height/2,bx=Math.max(b.left,Math.min(ax,b.right)),by=Math.max(b.top+24,Math.min(ay,b.bottom-24)),side=ax<b.left||ax>b.right;
+    if(!side)by=ay<b.top?b.top:b.bottom;if(ax>=b.left&&ax<=b.right&&ay>=b.top&&ay<=b.bottom){t.setAttribute('hidden','');return}
+    var dx=bx-ax,dy=by-ay,c=side?[ax+dx*.5,ay,bx-dx*.5,by]:[ax,ay+dy*.5,bx,by-dy*.5];
+    /* leaves the number at its top or bottom when it can, so the line does not run through the title beside it */
+    var v=!side||Math.abs(dy)>a.height;if(side&&v)c=[ax,ay+dy*.8,ax+dx*.35,by];
+    var sx=v?ax:ax+Math.sign(dx)*(a.width/2+3),sy=v?ay+Math.sign(dy)*(a.height/2+3):ay;
+    t.removeAttribute('hidden');t.firstChild.setAttribute('d','M'+sx+' '+sy+'C'+c[0]+' '+c[1]+' '+c[2]+' '+c[3]+' '+bx+' '+by);t.lastChild.setAttribute('cx',bx);t.lastChild.setAttribute('cy',by);
+  }
   function place(){
     if(MOVED){var W=document.documentElement.clientWidth,Q=innerHeight;$('rv-a').hidden=true;
       if(MOVED.h!=null){dlg.style.maxHeight=dlg.style.height=Math.round(Math.max(96,Math.min(MOVED.h,Q*.85)))+'px';return}
-      /* always whole on the screen, so its buttons stay in reach */ dlg.style.maxHeight=Q-16+'px';dlg.style.left=Math.max(8,Math.min(MOVED.x,W-dlg.offsetWidth-8))+'px';dlg.style.top=Math.max(8,Math.min(MOVED.y,Q-dlg.offsetHeight-8))+'px';return}
+      /* always whole on the screen, so its buttons stay in reach */ dlg.style.maxHeight=Q-16+'px';dlg.style.left=Math.max(8,Math.min(MOVED.x,W-dlg.offsetWidth-8))+'px';dlg.style.top=Math.max(8,Math.min(MOVED.y,Q-dlg.offsetHeight-8))+'px';tie();return}
+    tie();
     var vw=document.documentElement.clientWidth,vh=innerHeight,r=anchor.getBoundingClientRect(),gap=18,R=vw-r.right-gap-10,L=r.left-gap-10,side=R>=380||R>=L?'right':'left',room=Math.max(R,side==='right'?R:L),w=Math.min(380,room);
     if(w<290||vw<600)side='sheet';dlg.dataset.side=side;document.body.classList.toggle('sheet',side==='sheet');
     if(side==='sheet'){dlg.style.cssText='left:0;right:0;bottom:0;top:auto;width:auto;max-height:'+Math.round(vh*.66)+'px';return}
@@ -541,8 +560,8 @@ window.MOCKUPS={
     h.addEventListener('pointermove',function(e){if(!d)return;var x=e.clientX-d.x,y=e.clientY-d.y;if(!d.on&&Math.abs(x)+Math.abs(y)<4)return;d.on=1;dlg.classList.add('mv');MOVED=d.s?{h:d.h-y}:{x:d.l+x,y:d.t+y};place()});
     function end(){d=null;dlg.classList.remove('mv')}h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)})();
   addEventListener('resize',function(){if(MOVED&&(MOVED.h!=null)!==(innerWidth<600)){MOVED=null;if(dlg.open)place()}});
-  dlg.addEventListener('close',function(){MOVED=null;flush();if(dic&&dic.active())dic.stop();document.body.classList.remove('sheet');cur=null;if(anchor){anchor.classList.remove('on');anchor.focus({preventScroll:true});anchor=null}});
-  box.addEventListener('input',function(){DRAFT[cur]=box.value;later(cur)});
+  dlg.addEventListener('close',function(){MOVED=null;tie();flush();if(dic&&dic.active())dic.stop();document.body.classList.remove('sheet');cur=null;if(anchor){anchor.classList.remove('on');anchor.focus({preventScroll:true});anchor=null}});
+  box.addEventListener('input',function(){var v=box.value,i=HEARD&&micFor===cur?v.lastIndexOf(HEARD.trim()):-1;/* typed while talking: keep the words still being heard out of the saved text, they are added when they settle */if(i>=0)v=(v.slice(0,i)+v.slice(i+HEARD.trim().length)).replace(/ $/,'');DRAFT[cur]=v;later(cur)});
   function later(n){clearTimeout(timers[n]);if(dbState!=='on')return;if(n===cur)say('Saving…');timers[n]=setTimeout(function(){save(n)},900)}
 
   /* 6. Saving. One write at a time. Without a decision, the comment is saved and the decision stays as it was. */
@@ -565,33 +584,34 @@ window.MOCKUPS={
   $('rv-un').onclick=function(){DRAFT[cur]='';box.value='';save(cur,null)};
 
   /* 6b. Filters. With a filter on, the arrows go only through its numbers. The list is kept while you answer, so nothing jumps away. */
-  var FN={all:'All',wait:'Waiting',ok:'Approved',com:'Comments'},flt='all',FL=[];
+  var FN={all:'All',wait:'Waiting',ok:'Approved'},flt='all',FL=[];
   function match(f){return SEQ.filter(function(n){
     return f==='all'?INFO[n].m:f==='wait'?open4(n):f==='ok'?(INFO[n].m?appr(n):said(n)&&ANS[n].decision==='approved'):!!(ANS[n]&&ANS[n].comment)})}
   function inF(){return flt!=='all'&&FL.indexOf(cur)>=0}
   function walk(){return (inF()?FL:SEQ).filter(function(n){return !dead(n)&&(inF()||vis(n))})}
-  function filter(f){if(only&&(f==='wait'||f==='com'))setOnly(false);flt=f;FL=match(f);menu();bar()}
+  function filter(f){if(only&&f==='wait')setOnly(false);flt=f;FL=match(f);menu();bar()}
   function bar(){
-    var f=$('ask-f');if(!f.firstChild)Object.keys(FN).forEach(function(k){var b=el('button');b.type='button';b.dataset.f=k;b.onclick=function(){filter(k);paint();var f=k==='ok'||k==='com';side.toggleAttribute('data-open',f);$('side-t').setAttribute('aria-expanded',f);if(k==='wait'&&FL[0])open(FL[0],MAIN[FL[0]])};f.append(b)});
+    var f=$('ask-f');if(!f.firstChild)Object.keys(FN).forEach(function(k){var b=el('button');b.type='button';b.dataset.f=k;b.onclick=function(){filter(k);paint();var f=k==='ok';side.toggleAttribute('data-open',f);$('side-t').setAttribute('aria-expanded',f);if(k==='wait'&&FL[0])open(FL[0],MAIN[FL[0]])};f.append(b)});
     f.childNodes.forEach(function(b){b.replaceChildren(FN[b.dataset.f]+' ',el('i','',match(b.dataset.f).length));b.setAttribute('aria-pressed',b.dataset.f===flt)});
     var u=unsent(),s=$('ask-s');
     s.disabled=!u.length||!canSend||sending;$('ask-t').textContent=sending?'Sending…':LOCAL?'Copy':'Send';s.setAttribute('aria-label',u.length?$('ask-t').textContent+' '+u.length+(u.length===1?' answer':' answers')+' to Claude':'Send answers to Claude, nothing new to send');
-    $('out-n').hidden=!u.length;$('out-n').textContent=u.length;$('out-b').setAttribute('aria-label','Your answers, '+(u.length||'none')+' to send');if(!out.hidden)outbox();
+    $('out-n').hidden=!u.length;$('out-n').textContent=u.length;$('out-b').setAttribute('aria-label','Your answers, '+(u.length||'none')+' to send');var cn=SEQ.filter(function(n){return ANS[n]&&ANS[n].comment}).length;$('com-n').hidden=!cn;$('com-n').textContent=cn;$('com-b').setAttribute('aria-label','Your comments, '+(cn||'none'));if(!out.hidden)outbox();
     if(u.length&&!canSend&&!sending)tell('Write “check my mockup answers” in the chat and Claude reads them.');else if(u.length&&TOLD==='chat')tell('');
   }
 
   /* The list in the dock: first what Send will pass on, then every earlier answer. A click opens that number. */
-  var out=$('out');
-  function row(n){var a=ANS[n],l=el('li'),b=el('button'),t=el('span');b.type='button';b.disabled=dead(n);t.append(el('b','',INFO[n].of||INFO[n].m?n:'Page '+n));var d=el('em','',a.decision==='picked'?a.pick:a.decision?a.decision[0].toUpperCase()+a.decision.slice(1):'Comment');d.dataset.d=a.decision||'';b.append(t,d,el('small','',INFO[n].t));if(a.comment)b.append(el('q','',a.comment));b.onclick=function(){outs(false);open(n)};l.append(b);return l}
+  var out=$('out'),OM='send';
+  function row(n){var a=ANS[n],l=el('li'),b=el('button'),t=el('span');b.type='button';t.append(el('b','',INFO[n].of||INFO[n].m?n:'Page '+n));var d=el('em','',a.decision==='picked'?a.pick:a.decision?a.decision[0].toUpperCase()+a.decision.slice(1):'Comment');d.dataset.d=a.decision||'';b.append(t,d,el('small','',INFO[n].t));if(a.comment)b.append(el('q','',a.comment));b.onclick=function(){outs(false);if(!dead(n)){open(n);return}var h='#m'+key(INFO[n].of||n);if(location.hash===h)route();else location.hash=h};l.append(b);return l}
   function outbox(){
+    if(OM==='com'){var cs=SEQ.filter(function(n){return ANS[n]&&ANS[n].comment}).sort(function(x,y){return ANS[x].at<ANS[y].at?1:-1}),cu=el('ul');cs.forEach(function(n){cu.append(row(n))});$('out-l').replaceChildren(cs.length?cu:el('p','no','No comments yet. Click a number and write or speak one.'));return}
     var o=$('out-l'),u=unsent(),old=SEQ.filter(function(n){return ANS[n]&&u.indexOf(n)<0}),up=o.querySelector('details'),was=up&&up.open;
     function newest(x,y){return ANS[x].at<ANS[y].at?1:-1}function put(l){var ul=el('ul');l.sort(newest).forEach(function(n){ul.append(row(n))});return ul}
     o.replaceChildren(el('h3','',u.length?(LOCAL?'Copy':'Send')+' will pass on '+u.length+(u.length===1?' answer':' answers'):'Nothing new to send'));
     if(u.length)o.append(put(u));else o.append(el('p','no','Click a number, then approve, decline or comment. It shows here until you send it.'));
     if(old.length){var d=el('details'),s=el('summary','','Sent or done before ('+old.length+')');d.open=!!was;d.append(s,put(old));o.append(d)}
   }
-  function outs(v){out.hidden=!v;$('out-b').setAttribute('aria-expanded',v);if(v)outbox()}
-  $('out-b').onclick=function(){outs(out.hidden)};$('out-x').onclick=function(){outs(false);$('out-b').focus()};
+  function outs(v,m){OM=m||OM;out.hidden=!v;$('out-h').textContent=OM==='com'?'Your comments':'Your answers';$('out-b').setAttribute('aria-expanded',v&&OM==='send');$('com-b').setAttribute('aria-expanded',v&&OM==='com');if(v){outbox();$('out-l').scrollTop=0}}
+  $('out-b').onclick=function(){outs(out.hidden||OM!=='send','send')};$('com-b').onclick=function(){outs(out.hidden||OM!=='com','com')};$('out-x').onclick=function(){outs(false);$(OM==='com'?'com-b':'out-b').focus()};
   document.addEventListener('click',function(e){if(!out.hidden&&e.target.isConnected&&!e.target.closest('.snd'))outs(false)});
   addEventListener('keydown',function(e){if(e.key==='Escape'&&!out.hidden)outs(false)});
 
@@ -681,7 +701,11 @@ window.MOCKUPS={
   /* 7. Voice typing. Spoken words are added at the end of the comment. */
   var micOff='To speak, tap the box and use the microphone on your keyboard.',micFor=null;
   function micHint(t){$('rv-h').textContent=t!=null?t:(dic||dic===undefined?'':micOff)}
-  function add(text,n){var v=n in DRAFT?DRAFT[n]:(ANS[n]&&ANS[n].comment)||'';v=v?(/\s$/.test(v)||/^\s/.test(text)?v+text:v+' '+text):text.replace(/^\s+/,'');DRAFT[n]=v;if(n===cur){box.value=v;later(n)}else save(n)}
+  /* While you talk, the words appear in the field itself. HEARD is the part that can still change. */
+  var HEARD='',KEPT='';
+  function joined(text,n){var v=n in DRAFT?DRAFT[n]:(ANS[n]&&ANS[n].comment)||'';return v?(/\s$/.test(v)||/^\s/.test(text)?v+text:v+' '+text):text.replace(/^\s+/,'')}
+  function hear(text){HEARD=text||'';if(micFor!==cur)return;box.value=HEARD?joined(HEARD,cur):joined('',cur).replace(/ $/,'');box.scrollTop=box.scrollHeight}
+  function add(text,n){HEARD='';if(KEPT&&text.trim()===KEPT.trim()){KEPT='';return}KEPT='';var v=joined(text,n);DRAFT[n]=v;if(n===cur){box.value=v;later(n)}else save(n)}
   mic.onclick=function(){
     if(dic.active()){dic.stop();return}
     micFor=cur;
@@ -700,9 +724,9 @@ window.MOCKUPS={
   use('dictation').then(function(d){
     dic=d;if(!d){micHint();return}
     mic.hidden=false;$('rv-fd').classList.remove('nomic');
-    d.onPartial(function(e){if(micFor===cur)micHint(e.text||'Listening…')});
+    d.onPartial(function(e){hear(e.text)});
     d.onFinal(function(e){add(e.text,micFor)});
-    d.onState(function(e){var on=e.state!=='idle';mic.setAttribute('aria-pressed',on);mic.setAttribute('aria-label',on?'Stop listening':'Speak your comment');if(e.state==='listening')micHint('Listening… press the microphone to stop.');else if(!on&&(!e.reason||/stopped|hidden|time_limit/.test(e.reason)))micHint('')});
+    d.onState(function(e){var on=e.state!=='idle';if(!on&&HEARD){var h=HEARD;add(h,micFor);KEPT=h}else if(on&&e.state!=='listening')KEPT='';mic.setAttribute('aria-pressed',on);mic.setAttribute('aria-label',on?'Stop listening':'Speak your comment');if(e.state==='listening')micHint('Listening… press the microphone to stop.');else if(!on&&(!e.reason||/stopped|hidden|time_limit/.test(e.reason)))micHint('')});
   });
 
   use('comments').then(function(c){com=c;check()});
