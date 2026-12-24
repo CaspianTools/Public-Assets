@@ -29,6 +29,10 @@ Public-Assets/
 
 A repo folder only needs the subfolders it actually uses. A product with version numbers (an extension, a desktop or mobile app) usually writes `release-notes/`; a continuously deployed web app writes `updates/`. Both appear in the feeds.
 
+## Skills for Claude
+
+`.claude-plugin/marketplace.json` lists the free skills in `caspiantools/plugins/`, so Claude can install them from this repo and keep them up to date. Each folder is a copy of the same folder in the caspiantools repo. When a skill gets a new version there, copy the folder here in the same turn; people get the update from this copy. Free skills only: this repo is public.
+
 ## Feeds
 
 | Feed | RSS | JSON Feed |

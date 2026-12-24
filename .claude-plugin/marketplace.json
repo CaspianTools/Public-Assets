@@ -1,0 +1,12 @@
+{
+  "name": "caspian-tools",
+  "owner": { "name": "Caspian Tools", "url": "https://caspiantools.com" },
+  "metadata": { "description": "Skills for Claude by Caspian Tools." },
+  "plugins": [
+    {
+      "name": "mockup-assistant",
+      "description": "Claude draws your mockups on one page with a number on everything. Click a number, then approve it, decline it or say what to change.",
+      "source": "./caspiantools/plugins/mockup-assistant"
+    }
+  ]
+}
