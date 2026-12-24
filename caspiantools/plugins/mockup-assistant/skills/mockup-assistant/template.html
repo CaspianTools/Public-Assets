@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mockups</title>
-<!-- Mockup Assistant, page template 1.1.0, from https://caspiantools.com/skills/mockup-assistant
+<!-- Mockup Assistant, page template 1.2.0, from https://caspiantools.com/skills/mockup-assistant
      Change three things: the title, the pages (THE PAGES) and the MOCKUPS block under them.
      Everything after THE ENGINE is the reviewing part. Leave it as it is. -->
 <style>
@@ -24,10 +24,10 @@ body{margin:0;padding:0 max(16px,env(safe-area-inset-right,0px)) 96px max(16px,e
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--k-bg:#161616;--k-lift:#3b3b3b;--k-pri:#d97757;--k-on:#1a1a1a;--k-tint:#3d2a23;--k-prt:#eb9a80;--k-panel:#212121;--k-ink:#f2f2f2;--k-ink2:#adadad;--k-line:#3a3a3a;--k-edge:#8a8a8a}}
 :root[data-theme="dark"]{--k-bg:#161616;--k-lift:#3b3b3b;--k-pri:#d97757;--k-on:#1a1a1a;--k-tint:#3d2a23;--k-prt:#eb9a80;--k-panel:#212121;--k-ink:#f2f2f2;--k-ink2:#adadad;--k-line:#3a3a3a;--k-edge:#8a8a8a}
 body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
-#side,.ask,.res,.rv,.pgnav,.nb,.mt,.msn,.pts,.pg>.wrap>:is(h1,.lede,.note,.stat,.sw,.acct,.ksw,.foot),.pg :is(.cap,.rd-cap,.rd-head){
+#side,.ask,.rv,.pgnav,.nb,.mt,.msn,.pts,.pg>.wrap>:is(h1,.lede,.note,.stat,.sw,.acct,.ksw,.foot),.pg :is(.cap,.rd-cap,.rd-head){
   --page:var(--k-bg);--panel:var(--k-panel);--ink:var(--k-ink);--ink2:var(--k-ink2);--line:var(--k-line);--accent:var(--k-pri);--accent-ink:var(--k-on);--accent-soft:var(--k-bg);--accent-2:var(--k-edge);
   --good:var(--k-ink);--good-soft:transparent;--warn:var(--k-ink);--warn-soft:transparent;--font-ui:var(--k-font);font-family:var(--k-font)}
-:is(#side,.ask,.res,.rv,.nb,.pgnav) :focus-visible,.nb:focus-visible{outline:2px solid var(--k-pri);outline-offset:2px}
+:is(#side,.ask,.rv,.nb,.pgnav) :focus-visible,.nb:focus-visible{outline:2px solid var(--k-pri);outline-offset:2px}
 .pg>.wrap>h1{font-size:26px!important;font-weight:600!important;letter-spacing:0!important;display:flex;gap:12px;align-items:center;color:var(--k-ink)}
 .pg>.wrap>.note,.pg>.wrap>.stat{display:block;margin:6px 0 0;padding:0;border:0;border-radius:0;background:none;font-size:14px;font-weight:400;color:var(--k-ink2)}
 .pn{margin:0!important;color:inherit!important;display:inline-flex}
@@ -79,12 +79,24 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 /* Send floats at the bottom right */
 .snd{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:15;display:grid;gap:10px;justify-items:end;font:15px/1.4 var(--k-font);pointer-events:none}
 .snd>*{pointer-events:auto}
-.snd button{min-width:88px;min-height:44px;padding:0 20px;border:1px solid var(--k-pri);border-radius:calc(var(--k-rn) * 1.5);background:var(--k-pri);color:var(--k-on);font:600 15px var(--k-font);cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.14)}.snd button:not(:disabled):hover{background:color-mix(in srgb,var(--k-pri) 90%,#000)}
-.snd button:disabled{background:var(--k-tint);border-color:color-mix(in srgb,var(--k-clay) 35%,var(--k-tint));color:var(--k-prt);cursor:default;box-shadow:none}
+/* the dock: a list of your answers, and Send */
+.dock{display:flex;align-items:center;gap:4px;padding:5px;border:1px solid var(--k-line);border-radius:28px;background:var(--k-panel);box-shadow:0 6px 24px rgba(0,0,0,.16)}
+.dock button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:0;border-radius:22px;font:600 15px var(--k-font);cursor:pointer}
+.dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.dock .ls{position:relative;min-width:48px;padding:0 12px;background:none;color:var(--k-ink)}.dock .ls:is(:hover,[aria-expanded=true]){background:color-mix(in srgb,var(--k-ink) 8%,var(--k-panel))}.dock .ls svg{stroke-width:2.1}
+.dock .ls i{min-width:22px;height:22px;box-sizing:border-box;padding:0 6px;border-radius:11px;background:var(--k-tint);color:var(--k-prt);font:600 12.5px/22px var(--k-font);text-align:center;font-variant-numeric:tabular-nums}
+#ask-s{padding:0 14px 0 18px;background:var(--k-pri);color:var(--k-on)}#ask-s:not(:disabled):hover{background:color-mix(in srgb,var(--k-pri) 90%,#000)}
+#ask-s:disabled{background:color-mix(in srgb,var(--k-ink) 6%,var(--k-panel));color:var(--k-ink2);cursor:default}
 .snd button:focus-visible{outline:2px solid var(--k-pri);outline-offset:2px}
+.out{display:flex;flex-direction:column;width:min(360px,calc(100vw - 32px));max-height:min(520px,calc(100dvh - 110px));border:1px solid var(--k-line);border-radius:var(--k-r2);background:var(--k-panel);color:var(--k-ink);box-shadow:0 12px 32px rgba(0,0,0,.16)}
+.out header{display:flex;align-items:center;gap:10px;padding:12px 8px 8px 18px}.out h2{flex:1;margin:0;font-size:17px;font-weight:600}
+.out header button{width:44px;height:44px;padding:0;border:0;border-radius:22px;background:none;color:var(--k-ink);font-size:20px;cursor:pointer}
+.ob{overflow:auto;overscroll-behavior:contain;padding:0 8px 10px}.ob h3,.ob summary{margin:0;padding:6px 10px;font-size:13px;font-weight:600;color:var(--k-ink2)}.ob summary{min-height:44px;box-sizing:border-box;line-height:32px;cursor:pointer}
+.ob .no{margin:0 10px 8px;padding:0;border:0;max-width:none;background:none;color:var(--k-ink2)}
+.ob ul{list-style:none;margin:0;padding:0}.ob li button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;width:100%;min-height:44px;padding:9px 10px;border:0;border-radius:12px;background:none;color:var(--k-ink);font:14px/1.4 var(--k-font);text-align:left;cursor:pointer}
+.ob li button:not(:disabled):hover{background:color-mix(in srgb,var(--k-ink) 6%,var(--k-panel))}.ob li button:disabled{cursor:default}
+.ob b{font-weight:600;font-variant-numeric:tabular-nums}.ob em{font-style:normal;font-weight:600;font-size:13px}.ob em[data-d=approved]{color:var(--k-prt)}.ob q,.ob small{grid-column:1/-1;font-size:14px;color:var(--k-ink2);overflow-wrap:anywhere}.ob small{font-size:13px}
 .snd p{margin:0;max-width:min(300px,calc(100vw - 40px));box-sizing:border-box;padding:10px 14px;border:1px solid var(--k-line);border-radius:10px;background:var(--k-panel);color:var(--k-ink);font-size:14px}.snd p.bad{font-weight:600}.snd p:empty{display:none}
-.res{list-style:none;max-width:1240px;margin:0 auto 30px;padding:0;display:grid;gap:12px;max-height:300px;overflow:auto;padding:4px;color:var(--k-ink)}
-.res li{display:flex;gap:10px;align-items:center}
 /* page list */
 /* the page list: a soft floating panel. The open page is one rounded group that holds its mockups. */
 #side{--soft:color-mix(in srgb,var(--k-ink) 5%,var(--k-panel));--soft2:color-mix(in srgb,var(--k-ink) 9%,var(--k-panel));font-size:15px;line-height:1.35;background:var(--k-panel);color:var(--k-ink)}
@@ -113,12 +125,15 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 #side .w u{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #side ol ol{padding:0 6px 0 6px}
 #side ol ol.in{animation:sidein .28s cubic-bezier(.2,.8,.2,1)}@keyframes sidein{from{opacity:0;transform:translateY(-6px)}}
-#side ol ol a{display:block;font-size:14px;padding:8px 10px 9px 35px;border-radius:12px}
+#side ol ol a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 8px;align-items:baseline;font-size:14px;padding:8px 10px 9px 12px;border-radius:12px}
+#side ol ol a>em{min-width:30px;font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}#side ol ol a[data-s=old]>em{font-weight:400;color:var(--k-ink2)}#side ol ol a>small{grid-column:2;justify-self:start}
+#side #side-l>li{position:relative}#side #side-l>li:has(.chv)>a{padding-right:42px}
+#side .chv{position:absolute;right:3px;top:4px;width:36px;height:36px;padding:0;border:0;border-radius:12px;background:none;color:var(--k-ink2);display:grid;place-items:center;cursor:pointer}#side .chv::before{content:"";position:absolute;inset:-4px}#side .chv:hover{background:var(--soft2);color:var(--k-ink)}
+#side .chv svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}#side .chv[aria-expanded=false] svg{transform:rotate(-90deg)}
 #side ol ol a:hover{background:var(--soft2)}
 #side ol ol li+li{margin-top:2px}
 #side ol ol a.see{background:var(--k-lift);box-shadow:0 1px 2px rgb(0 0 0/.05),0 2px 8px rgb(0 0 0/.05)}
 #side ol ol a[data-s=old]>span{color:var(--k-ink2)}
-#side ol ol em{display:flex;align-items:center;gap:8px;margin-top:5px;font-style:normal;font-size:12.5px;color:var(--k-ink2);font-variant-numeric:tabular-nums}
 /* status chip under the title: Pending has a dot, Approved a tick, Old is plain */
 #side small{display:inline-flex;align-items:center;gap:5px;padding:0 9px;border-radius:10px;font-size:12px;font-weight:500;line-height:20px;background:var(--soft2);color:var(--k-ink2)}
 #side small[data-s=approved]{color:var(--k-ink)}#side small[data-s=approved]::before{content:"";width:9px;height:5px;margin:-3px 1px 0 0;border:solid currentColor;border-width:0 0 1.7px 1.7px;transform:rotate(-45deg);box-sizing:border-box}
@@ -154,6 +169,8 @@ body{background:var(--k-bg);padding-top:0;padding-bottom:96px}
 .rv[data-side=sheet]{border-radius:var(--k-r2) var(--k-r2) 0 0;border-width:1px 0 0}
 .rv header{display:flex;gap:10px;align-items:center}
 .rv header div{flex:1;min-width:0}
+/* hold the top of the popup to move it */
+#rv header{position:relative;margin:-16px -18px 0;padding:22px 18px 0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}#rv header::before{content:"";position:absolute;left:50%;top:8px;width:36px;height:4px;margin-left:-18px;border-radius:2px;background:var(--k-line)}#rv header:hover::before{background:var(--k-edge)}#rv.mv{box-shadow:0 18px 44px rgba(0,0,0,.24)}#rv.mv header{cursor:grabbing}
 .rv h2{margin:0;font-size:16px;line-height:1.3;font-weight:600;display:flex;gap:10px;align-items:center}
 .rv h2 b{flex:none;box-sizing:border-box;min-width:28px;height:28px;padding:0 8px;border-radius:var(--k-rn);background:var(--k-pri);color:var(--k-on);font-size:13px;font-weight:600;display:grid;place-items:center;font-variant-numeric:tabular-nums}
 .rv h2 small{display:block;font-size:13px;font-weight:400;color:var(--k-ink2)}
@@ -227,8 +244,10 @@ body.sheet{padding-bottom:70dvh}
   <div class="zs" id="ask-z" role="group" aria-label="Screen size" hidden><button type="button">Desktop</button><button type="button">Phone</button></div>
   <button type="button" class="gear" id="cfg-b" aria-label="Settings" title="Settings" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
 </section>
-<div class="snd" id="snd"><p id="ask-m" role="status"></p><button type="button" id="ask-s" disabled>Send</button></div>
-<ol class="res" id="ask-l" hidden></ol>
+<div class="snd" id="snd"><p id="ask-m" role="status"></p>
+  <section class="out" id="out" aria-labelledby="out-h" hidden><header><h2 id="out-h">Your answers</h2><button type="button" id="out-x" aria-label="Close">×</button></header><div class="ob" id="out-l"></div></section>
+  <div class="dock" id="dock"><button type="button" class="ls" id="out-b" aria-expanded="false" aria-controls="out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7h11M9 12h11M9 17h11M4.5 7h.01M4.5 12h.01M4.5 17h.01"/></svg><i id="out-n" hidden></i></button><button type="button" id="ask-s" disabled><span id="ask-t">Send</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div>
+</div>
 
 <!-- THE PAGES. One .pg per screen or element, numbered in the order they were made. Inside it, one .opt per mockup: a caption
      ("number · title" and one sentence), then the drawing in .frame. Numbers never change and are never used twice. -->
@@ -388,19 +407,26 @@ window.MOCKUPS={
   }
   var find=$('side-f');find.oninput=function(){menu()};find.onkeydown=function(e){if(e.key==='Enter'){var a=list.querySelector('a[data-hit]')||list.querySelector('a');if(a){e.preventDefault();a.click()}}else if(e.key==='Escape'&&find.value){e.stopPropagation();find.value='';menu()}};
   /* The mockups you are looking at are lifted in the list. */
-  var DREW='';function spy(){var y=innerHeight*.4;list.querySelectorAll('ol ol a,li ol a').forEach(function(a){var c=caps[a.dataset.k],r=c&&c.parentElement.getBoundingClientRect();a.classList.toggle('see',!!r&&r.height>0&&r.top<y&&r.bottom>y)})}
+  var DREW={},OPEN={};function spy(){var y=innerHeight*.4;list.querySelectorAll('ol ol a,li ol a').forEach(function(a){var c=caps[a.dataset.k],r=c&&c.parentElement.getBoundingClientRect();a.classList.toggle('see',!!r&&r.height>0&&r.top<y&&r.bottom>y)})}
   addEventListener('scroll',function(){requestAnimationFrame(spy)},{passive:true});
   document.addEventListener('keydown',function(e){if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey||/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)||e.target.isContentEditable||dlg.open||innerWidth<1100)return;e.preventDefault();find.focus();find.select()});
   function menu(){
     var q=find.value.trim().toLowerCase();function hit(k){return (k+' '+INFO[k].t).toLowerCase().indexOf(q)>=0}
     list.replaceChildren();
+    /* With a filter on, the list holds only its numbers. A change belongs to its mockup. */
+    var F=flt==='all'?null:FL.map(function(k){return INFO[k].of||k});
     TOP.forEach(function(n){
-      var sub=SEQ.filter(function(k){return pageOf(k)===n&&INFO[k].m&&vis(k)&&(!q||hit(k))}),own=!q||hit(n);if(!own&&!sub.length)return;
+      var sub=SEQ.filter(function(k){return pageOf(k)===n&&INFO[k].m&&vis(k)&&(!q||hit(k))&&(!F||F.indexOf(k)>=0)}),own=F?F.indexOf(n)>=0&&(!q||hit(n)):!q||hit(n);if(!own&&!sub.length)return;
       var li=el('li'),a=el('a'),w=SEQ.filter(function(k){return pageOf(k)===n&&open4(k)}).length;a.href='#p'+n;if(q&&own)a.dataset.hit=1;a.append(el('b','',n),el('span','',INFO[n].t));if(w){var bd=el('span','w',w);bd.append(el('u','',' waiting'));bd.title=w+' waiting';a.append(bd)}
       if(n===page)a.setAttribute('aria-current','page');li.append(a);
-      if(q?sub.length:n===page){var ol=el('ol',!q&&DREW!==n?'in':'');if(!q)DREW=n;sub.forEach(function(k){var l=el('li'),b=el('a'),s=el('small','',NAME[ST(k)[0]]);s.dataset.s=ST(k)[0];b.href='#m'+key(k);if(q)b.dataset.hit=1;b.dataset.s=s.dataset.s;b.dataset.k=k;var em=el('em','',k+' ');em.append(s);b.append(el('span','',INFO[k].t+' '),em);l.append(b);ol.append(l)});li.append(ol)}
+      /* The arrow folds and unfolds the mockups of a page. Until it is used, only the page you are on is unfolded. */
+      var up=n in OPEN?OPEN[n]:n===page;
+      if(!q&&sub.length){var ch=el('button','chv');ch.type='button';ch.dataset.p=n;ch.setAttribute('aria-expanded',up);ch.setAttribute('aria-label','Mockups of page '+n+', '+INFO[n].t);ch.title=up?'Hide the mockups':'Show the mockups';ch.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 10l4 4 4-4"/></svg>';
+        ch.onclick=function(){OPEN[n]=!up;menu();var b=list.querySelector('.chv[data-p="'+n+'"]');if(b)b.focus({preventScroll:true})};li.append(ch)}
+      if(!q&&!up)delete DREW[n];
+      if(q?sub.length:up&&sub.length){var ol=el('ol',!q&&!DREW[n]?'in':'');if(!q)DREW[n]=1;sub.forEach(function(k){var l=el('li'),b=el('a'),s=el('small','',NAME[ST(k)[0]]);s.dataset.s=ST(k)[0];b.href='#m'+key(k);if(q)b.dataset.hit=1;b.dataset.s=s.dataset.s;b.dataset.k=k;b.append(el('em','',k+' '),el('span','',INFO[k].t+' '),s);l.append(b);ol.append(l)});li.append(ol)}
       list.append(li)});
-    $('side-0').hidden=!!list.firstChild;
+    $('side-0').hidden=!!list.firstChild;$('side-0').textContent=F&&!q?'Nothing here right now.':'Nothing found.';
     var ms=SEQ.filter(function(k){return INFO[k].m}),dn=ms.filter(function(k){return !open4(k)}).length;$('side-d').textContent=dn===ms.length?'All '+ms.length+' decided':dn+' of '+ms.length+' decided';$('side-b').style.width=dn/ms.length*100+'%';spy();
     $('side-c').textContent='Page '+page+' of '+TOP.length+' · '+INFO[page].t;
   }
@@ -435,12 +461,17 @@ window.MOCKUPS={
     if(i<TOP.length-1){a=el('a','',TOP[i+1]+' · '+INFO[TOP[i+1]].t+' →');a.href='#p'+TOP[i+1];nv.append(a)}p.append(nv)});
 
   /* 5. The popup stands to the right or left of its number. On a narrow screen it is a sheet at the bottom and the number stays above it. */
+  /* MOVED holds where the viewer dragged the popup. It stays there until it closes or another number opens. */
+  var MOVED=null;
   function place(){
+    if(MOVED){var W=document.documentElement.clientWidth,Q=innerHeight;$('rv-a').hidden=true;
+      if(MOVED.h!=null){dlg.style.maxHeight=dlg.style.height=Math.round(Math.max(96,Math.min(MOVED.h,Q*.85)))+'px';return}
+      /* always whole on the screen, so its buttons stay in reach */ dlg.style.maxHeight=Q-16+'px';dlg.style.left=Math.max(8,Math.min(MOVED.x,W-dlg.offsetWidth-8))+'px';dlg.style.top=Math.max(8,Math.min(MOVED.y,Q-dlg.offsetHeight-8))+'px';return}
     var vw=document.documentElement.clientWidth,vh=innerHeight,r=anchor.getBoundingClientRect(),gap=18,R=vw-r.right-gap-10,L=r.left-gap-10,side=R>=380||R>=L?'right':'left',room=Math.max(R,side==='right'?R:L),w=Math.min(380,room);
     if(w<290||vw<600)side='sheet';dlg.dataset.side=side;document.body.classList.toggle('sheet',side==='sheet');
     if(side==='sheet'){dlg.style.cssText='left:0;right:0;bottom:0;top:auto;width:auto;max-height:'+Math.round(vh*.66)+'px';return}
     dlg.style.cssText='width:'+w+'px;max-height:'+(vh-20)+'px';
-    /* keep the floating Send button free */ var fl=$('ask-s').getBoundingClientRect(),low=(side==='right'?r.right+gap+w:r.left-gap)>fl.left-8?vh-fl.top+8:10;dlg.style.maxHeight=vh-10-low+'px';
+    /* keep the floating Send button free */ var fl=$('dock').getBoundingClientRect(),low=(side==='right'?r.right+gap+w:r.left-gap)>fl.left-8?vh-fl.top+8:10;dlg.style.maxHeight=vh-10-low+'px';
     var h=dlg.offsetHeight,mid=r.top+r.height/2,top=Math.max(10,Math.min(mid-70,vh-h-low));
     dlg.style.top=top+'px';dlg.style.left=(side==='right'?r.right+gap:r.left-gap-w)+'px';
     var ay=mid-top-8;$('rv-a').style.top=Math.max(16,Math.min(ay,h-30))+'px';$('rv-a').hidden=ay<10||ay>h-24;
@@ -481,7 +512,7 @@ window.MOCKUPS={
     if(dead(n))return;if(cfg.open)cfg.close();
     if(!vis(n))setOnly(false);
     if(pageOf(n)!==page){history.replaceState(null,'','#p'+pageOf(n));show(pageOf(n))}
-    lay();cur=n;var i=INFO[n],pin=pins.find(function(p){return p.n===n&&!p.b.hidden});
+    if(cur!==n)MOVED=null;lay();cur=n;var i=INFO[n],pin=pins.find(function(p){return p.n===n&&!p.b.hidden});
     if(anchor)anchor.classList.remove('on');anchor=from||(pin?pin.b:MAIN[n]);anchor.classList.add('on');
     $('rv-n').textContent=i.of?i.i:n;$('rv-l').textContent=i.of?'Mockup '+i.of+', change '+i.i:i.m?'Mockup':'Page';$('rv-wh').textContent=QUESTIONS[n]?'Question':'What it is';$('rv-t').textContent=i.t;$('rv-w').textContent=i.w;$('rv-s').textContent=i.s||'No suggestion has been written for this one yet.';
     var Q=QUESTIONS[n],ob=$('rv-o');ob.replaceChildren();ob.hidden=!Q;$('rv-3').classList.toggle('q',!!Q);
@@ -504,7 +535,13 @@ window.MOCKUPS={
   addEventListener('keydown',function(e){if(e.key==='Escape'&&dlg.open)shut()});
   $('rv-x').onclick=shut;
   $('rv-p').onclick=function(){var w=walk();open(w[w.indexOf(cur)-1])};$('rv-q').onclick=function(){var w=walk();open(w[w.indexOf(cur)+1])};
-  dlg.addEventListener('close',function(){flush();if(dic&&dic.active())dic.stop();document.body.classList.remove('sheet');cur=null;if(anchor){anchor.classList.remove('on');anchor.focus({preventScroll:true});anchor=null}});
+  /* Drag: sideways and up or down beside a number; on a narrow screen the sheet gets taller or shorter. */
+  (function(){var h=dlg.querySelector('header'),d=null;
+    h.addEventListener('pointerdown',function(e){if(e.button||e.target.closest('button'))return;var b=dlg.getBoundingClientRect();d={x:e.clientX,y:e.clientY,l:b.left,t:b.top,h:b.height,s:dlg.dataset.side==='sheet'};h.setPointerCapture(e.pointerId)});
+    h.addEventListener('pointermove',function(e){if(!d)return;var x=e.clientX-d.x,y=e.clientY-d.y;if(!d.on&&Math.abs(x)+Math.abs(y)<4)return;d.on=1;dlg.classList.add('mv');MOVED=d.s?{h:d.h-y}:{x:d.l+x,y:d.t+y};place()});
+    function end(){d=null;dlg.classList.remove('mv')}h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)})();
+  addEventListener('resize',function(){if(MOVED&&(MOVED.h!=null)!==(innerWidth<600)){MOVED=null;if(dlg.open)place()}});
+  dlg.addEventListener('close',function(){MOVED=null;flush();if(dic&&dic.active())dic.stop();document.body.classList.remove('sheet');cur=null;if(anchor){anchor.classList.remove('on');anchor.focus({preventScroll:true});anchor=null}});
   box.addEventListener('input',function(){DRAFT[cur]=box.value;later(cur)});
   function later(n){clearTimeout(timers[n]);if(dbState!=='on')return;if(n===cur)say('Saving…');timers[n]=setTimeout(function(){save(n)},900)}
 
@@ -533,17 +570,30 @@ window.MOCKUPS={
     return f==='all'?INFO[n].m:f==='wait'?open4(n):f==='ok'?(INFO[n].m?appr(n):said(n)&&ANS[n].decision==='approved'):!!(ANS[n]&&ANS[n].comment)})}
   function inF(){return flt!=='all'&&FL.indexOf(cur)>=0}
   function walk(){return (inF()?FL:SEQ).filter(function(n){return !dead(n)&&(inF()||vis(n))})}
-  function filter(f){if(only&&(f==='wait'||f==='com'))setOnly(false);flt=f;FL=match(f);results();bar()}
-  function results(){var o=$('ask-l');o.replaceChildren();o.hidden=flt==='all';if(o.hidden)return;
-    FL.forEach(function(n){var l=el('li');l.append(btn(n,INFO[n].of||INFO[n].m?n:'Page '+n),el('span','',INFO[n].t));o.append(l)});
-    if(!FL.length)o.append(el('li','','Nothing here right now.'))}
+  function filter(f){if(only&&(f==='wait'||f==='com'))setOnly(false);flt=f;FL=match(f);menu();bar()}
   function bar(){
-    var f=$('ask-f');if(!f.firstChild)Object.keys(FN).forEach(function(k){var b=el('button');b.type='button';b.dataset.f=k;b.onclick=function(){filter(k);paint();if(k==='wait'&&FL[0])open(FL[0],MAIN[FL[0]])};f.append(b)});
+    var f=$('ask-f');if(!f.firstChild)Object.keys(FN).forEach(function(k){var b=el('button');b.type='button';b.dataset.f=k;b.onclick=function(){filter(k);paint();var f=k==='ok'||k==='com';side.toggleAttribute('data-open',f);$('side-t').setAttribute('aria-expanded',f);if(k==='wait'&&FL[0])open(FL[0],MAIN[FL[0]])};f.append(b)});
     f.childNodes.forEach(function(b){b.replaceChildren(FN[b.dataset.f]+' ',el('i','',match(b.dataset.f).length));b.setAttribute('aria-pressed',b.dataset.f===flt)});
     var u=unsent(),s=$('ask-s');
-    s.disabled=!u.length||!canSend||sending;s.textContent=sending?'Sending…':u.length?(LOCAL?'Copy ':'Send ')+u.length:LOCAL?'Copy':'Send';s.setAttribute('aria-label',u.length?s.textContent+(u.length===1?' answer':' answers')+' to Claude':'Send answers to Claude, nothing new to send');
+    s.disabled=!u.length||!canSend||sending;$('ask-t').textContent=sending?'Sending…':LOCAL?'Copy':'Send';s.setAttribute('aria-label',u.length?$('ask-t').textContent+' '+u.length+(u.length===1?' answer':' answers')+' to Claude':'Send answers to Claude, nothing new to send');
+    $('out-n').hidden=!u.length;$('out-n').textContent=u.length;$('out-b').setAttribute('aria-label','Your answers, '+(u.length||'none')+' to send');if(!out.hidden)outbox();
     if(u.length&&!canSend&&!sending)tell('Write “check my mockup answers” in the chat and Claude reads them.');else if(u.length&&TOLD==='chat')tell('');
   }
+
+  /* The list in the dock: first what Send will pass on, then every earlier answer. A click opens that number. */
+  var out=$('out');
+  function row(n){var a=ANS[n],l=el('li'),b=el('button'),t=el('span');b.type='button';b.disabled=dead(n);t.append(el('b','',INFO[n].of||INFO[n].m?n:'Page '+n));var d=el('em','',a.decision==='picked'?a.pick:a.decision?a.decision[0].toUpperCase()+a.decision.slice(1):'Comment');d.dataset.d=a.decision||'';b.append(t,d,el('small','',INFO[n].t));if(a.comment)b.append(el('q','',a.comment));b.onclick=function(){outs(false);open(n)};l.append(b);return l}
+  function outbox(){
+    var o=$('out-l'),u=unsent(),old=SEQ.filter(function(n){return ANS[n]&&u.indexOf(n)<0}),up=o.querySelector('details'),was=up&&up.open;
+    function newest(x,y){return ANS[x].at<ANS[y].at?1:-1}function put(l){var ul=el('ul');l.sort(newest).forEach(function(n){ul.append(row(n))});return ul}
+    o.replaceChildren(el('h3','',u.length?(LOCAL?'Copy':'Send')+' will pass on '+u.length+(u.length===1?' answer':' answers'):'Nothing new to send'));
+    if(u.length)o.append(put(u));else o.append(el('p','no','Click a number, then approve, decline or comment. It shows here until you send it.'));
+    if(old.length){var d=el('details'),s=el('summary','','Sent or done before ('+old.length+')');d.open=!!was;d.append(s,put(old));o.append(d)}
+  }
+  function outs(v){out.hidden=!v;$('out-b').setAttribute('aria-expanded',v);if(v)outbox()}
+  $('out-b').onclick=function(){outs(out.hidden)};$('out-x').onclick=function(){outs(false);$('out-b').focus()};
+  document.addEventListener('click',function(e){if(!out.hidden&&e.target.isConnected&&!e.target.closest('.snd'))outs(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&!out.hidden)outs(false)});
 
   /* 6c. Sending. It posts one comment on this page and sends it to Claude. Claude also reads the saved answers, so the comment can stay short. */
   var LOCAL=null,SENT='',com=null,canSend=false,sending=false,TOLD='';

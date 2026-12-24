@@ -1,6 +1,6 @@
 {
   "name": "mockup-assistant",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Claude draws your mockups on one page with a number on everything. Click a number, then approve it, decline it or say what to change.",
   "author": { "name": "Caspian Tools", "url": "https://caspiantools.com" },
   "homepage": "https://caspiantools.com/skills/mockup-assistant",
