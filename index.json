@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspiantools/updates/2026/2026-12-24-skills-page.md",
+      "folder": "caspiantools",
+      "product": "Caspian Tools Workspace",
+      "title": "New Skills page, with a free skill for reviewing mockups",
+      "date": "2026-12-24",
+      "type": "feature",
+      "social": false,
+      "summary": "caspiantools.com now has a Skills page, with ready-made skills you can add to Claude. The first one, Numbered mockups, is free. It puts a number on every page, mockup and suggestion, and each number opens a small popup where you can approve, decline or leave a comment, typed or spoken. The skill's page has a live demo, install steps for the Claude app and Claude Code, and the list of versions. You…",
+      "body": "caspiantools.com now has a Skills page, with ready-made skills you can add to Claude. The first one, Numbered mockups, is free. It puts a number on every page, mockup and suggestion, and each number opens a small popup where you can approve, decline or leave a comment, typed or spoken. The skill's page has a live demo, install steps for the Claude app and Claude Code, and the list of versions. You can find it at caspiantools.com/skills.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspiantools/updates/2026/2026-12-24-skills-page.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-24-skills-page.md"
+    },
+    {
       "id": "caspiantools/updates/2026/2026-12-20-ui-library-steppers-ids-presets.md",
       "folder": "caspiantools",
       "product": "Caspian Tools Workspace",
