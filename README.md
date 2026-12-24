@@ -31,7 +31,7 @@ A repo folder only needs the subfolders it actually uses. A product with version
 
 ## Skills for Claude
 
-`.claude-plugin/marketplace.json` lists the free skills in `caspiantools/plugins/`, so Claude can install them from this repo and keep them up to date. Each folder is a copy of the same folder in the caspiantools repo. When a skill gets a new version there, copy the folder here in the same turn; people get the update from this copy. Free skills only: this repo is public.
+This repo is also the marketplace for our free Claude skills: in Claude, add `https://github.com/CaspianTools/Public-Assets` as a marketplace. The skills are in `caspiantools/plugins/`, one folder each, and `.claude-plugin/marketplace.json` is generated from those folders. How to add or update one is in [CLAUDE.md](CLAUDE.md).
 
 ## Feeds
 

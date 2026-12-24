@@ -1,7 +1,12 @@
 {
   "name": "caspian-tools",
-  "owner": { "name": "Caspian Tools", "url": "https://caspiantools.com" },
-  "metadata": { "description": "Skills for Claude by Caspian Tools." },
+  "owner": {
+    "name": "Caspian Tools",
+    "url": "https://caspiantools.com"
+  },
+  "metadata": {
+    "description": "Skills for Claude by Caspian Tools."
+  },
   "plugins": [
     {
       "name": "mockup-assistant",

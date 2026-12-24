@@ -1,5 +1,42 @@
 # CLAUDE.md
 
+## Skills for Claude: where a new skill goes
+
+**Rule (owner, 24 Dec 2026).** This repository is the marketplace people add in
+Claude to install our skills and get their updates. Every skill goes in
+**`caspiantools/plugins/<skill-name>/`**, whichever project it was made for.
+Anything placed elsewhere is not found.
+
+```
+caspiantools/plugins/<skill-name>/
+├── .claude-plugin/plugin.json      name, version, description, author, homepage
+├── README.md                       what it does, in plain words
+└── skills/<skill-name>/
+    ├── SKILL.md                    starts with name: and description:
+    └── …                           any files the skill uses
+```
+
+`caspiantools/plugins/mockup-assistant/` is the example to copy.
+
+- **One name everywhere**: lowercase words joined by hyphens, the same for the
+  folder, `name` in `plugin.json`, the folder in `skills/` and `name` in
+  `SKILL.md`. Never change it after release: people would lose the updates.
+- **Every change raises `version`** in `plugin.json`. Without it nobody gets
+  the update. A new skill starts at `1.0.0`.
+- **Never edit `.claude-plugin/marketplace.json` by hand.** After a push to
+  `main`, the *Build index* workflow writes it from the folders.
+- **This repository is public. Free skills only.** Never a paid skill, a key, a
+  private link, or the owner's personal or project details.
+- **Nothing that conflicts with Islamic values.** When in doubt, ask the owner.
+- **A skill shown on caspiantools.com/skills** has its original in `plugins/` in
+  the `caspiantools` repository. Change it there first, then copy the whole
+  folder here in the same turn, with the same version.
+- **Only publish a new skill the owner has said yes to.**
+
+Before committing, run `node scripts/build-marketplace.mjs --validate`: it checks
+all of the shape above and that the version was raised. Then push to `main`, and
+check that the workflow passed and the skill is in `marketplace.json`.
+
 ## Owner actions live in GitHub issues, linked to the session that asked
 
 **Rule (owner, 20 Nov 2026).** Anything the owner has to do, decide or check

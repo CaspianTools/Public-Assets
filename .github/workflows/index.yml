@@ -5,7 +5,11 @@
 # hour. There is deliberately no cross-repo trigger: nothing here holds a token
 # for caspiantools.
 #
-# The commit this job makes uses GITHUB_TOKEN, and GitHub never starts a new
+# It then rebuilds .claude-plugin/marketplace.json from caspiantools/plugins/,
+# so a new skill for Claude is listed by itself. That comes second, so a broken
+# skill folder fails the run without holding back an update.
+#
+# The commits this job makes use GITHUB_TOKEN, and GitHub never starts a new
 # workflow run from a GITHUB_TOKEN push, so the job cannot loop on itself.
 
 name: Build index
@@ -16,6 +20,8 @@ on:
     paths:
       - '**/*.md'
       - scripts/build-index.mjs
+      - 'caspiantools/plugins/**'
+      - scripts/build-marketplace.mjs
       - .github/workflows/index.yml
   workflow_dispatch:
 
@@ -51,3 +57,17 @@ jobs:
           git commit -m "Rebuild index.json"
           git push
 
+      - name: Build marketplace.json
+        run: node scripts/build-marketplace.mjs
+
+      - name: Commit marketplace.json if it changed
+        run: |
+          if git diff --quiet -- .claude-plugin/marketplace.json; then
+            echo "marketplace.json unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .claude-plugin/marketplace.json
+          git commit -m "Rebuild marketplace.json"
+          git push
