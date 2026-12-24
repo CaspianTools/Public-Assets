@@ -1,0 +1,15 @@
+{
+  "package": "com.example.notes",
+  "name": "Example Notes",
+  "metadata": "fastlane/metadata/android",
+  "bundle": "app/build/outputs/bundle/release/app-release.aab",
+  "defaultLanguage": "en-US",
+  "track": "production",
+  "approver": "the app's owner",
+  "contactEmail": "support@example.com",
+  "privacyPolicy": "https://example.com/privacy",
+  "similarApps": [],
+  "rules": [
+    "Write each of the owner's own rules here, one per line."
+  ]
+}
