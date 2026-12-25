@@ -31,7 +31,7 @@ A repo folder only needs the subfolders it actually uses. A product with version
 
 ## Skills for Claude
 
-This repo is also the marketplace for our free Claude skills: in Claude, add `https://github.com/CaspianTools/Public-Assets` as a marketplace. The skills are in `caspiantools/plugins/`, one folder each, and `.claude-plugin/marketplace.json` is generated from those folders. How to add or update one is in [CLAUDE.md](CLAUDE.md).
+Our Claude skills are no longer published from this repo. They are kept in the private `CaspianTools/caspian-skills` repo. [CLAUDE.md](CLAUDE.md) says how to publish one here again.
 
 ## Feeds
 
