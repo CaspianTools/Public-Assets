@@ -1,8 +1,0 @@
-{
-  "name": "play-store-manager",
-  "version": "1.0.0",
-  "description": "Claude takes your Android app from finished code to live on Google Play, and keeps its store page, reviews and Google's rules in check between releases.",
-  "author": { "name": "Caspian Tools", "url": "https://caspiantools.com" },
-  "homepage": "https://caspiantools.com/skills/play-store-manager",
-  "keywords": ["android", "google play", "play store", "release", "screenshots", "store listing"]
-}

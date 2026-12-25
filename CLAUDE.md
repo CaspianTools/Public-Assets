@@ -2,10 +2,13 @@
 
 ## Skills for Claude: where a new skill goes
 
-**Rule (owner, 24 Dec 2026).** This repository is the marketplace people add in
-Claude to install our skills and get their updates. Every skill goes in
-**`caspiantools/plugins/<skill-name>/`**, whichever project it was made for.
-Anything placed elsewhere is not found.
+**Rule (owner, 25 Dec 2026).** Every skill is kept in the private repository
+`CaspianTools/caspian-skills`, and none is published here now. Mockup Assistant
+and Play Store Manager moved there that day.
+
+**Only when the owner asks to publish a skill for everyone** does a copy go
+here, in **`caspiantools/plugins/<skill-name>/`**, so that people can install it
+in Claude from this repository and get its updates.
 
 ```
 caspiantools/plugins/<skill-name>/
@@ -16,7 +19,7 @@ caspiantools/plugins/<skill-name>/
     └── …                           any files the skill uses
 ```
 
-`caspiantools/plugins/mockup-assistant/` is the example to copy.
+The git history of `caspiantools/plugins/mockup-assistant/` is the example to copy.
 
 - **One name everywhere**: lowercase words joined by hyphens, the same for the
   folder, `name` in `plugin.json`, the folder in `skills/` and `name` in

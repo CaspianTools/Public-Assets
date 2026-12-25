@@ -27,7 +27,8 @@ const git = (...args) => {
   }
 };
 
-const folders = readdirSync(join(ROOT, FOLDER), { withFileTypes: true })
+// No folder means no public skills; the list is then empty.
+const folders = (existsSync(join(ROOT, FOLDER)) ? readdirSync(join(ROOT, FOLDER), { withFileTypes: true }) : [])
   .filter((entry) => entry.isDirectory())
   .map((entry) => entry.name)
   .sort();
