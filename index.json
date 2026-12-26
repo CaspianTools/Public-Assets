@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-postman/updates/2026/2026-12-26-sendhaste-2-131-documentation.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.131.0 — The documentation has its own address",
+      "date": "2026-12-26",
+      "type": "release",
+      "social": true,
+      "summary": "The SendHaste documentation now lives at docs.sendhaste.com, with a cleaner look that is easier to read on a computer and on a phone. Every guide is one click away in the menu on the left, each page lists its own sections, and Search the documentation finds the right paragraph as you type. It is available in English, Azerbaijani, Russian, Turkish, French and German, in light and dark, and nobody n…",
+      "body": "The SendHaste documentation now lives at docs.sendhaste.com, with a cleaner look that is easier to read on a computer and on a phone.\nEvery guide is one click away in the menu on the left, each page lists its own sections, and **Search the documentation** finds the right paragraph as you type.\nIt is available in English, Azerbaijani, Russian, Turkish, French and German, in light and dark, and nobody needs to sign in to read it.\nOld links to the help center still work: they open the same guide at its new address.\nStart here: https://docs.sendhaste.com/en",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-26-sendhaste-2-131-documentation.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-26-sendhaste-2-131-documentation.md"
+    },
+    {
       "id": "caspiantools/updates/2026/2026-12-24-skills-page.md",
       "folder": "caspiantools",
       "product": "Caspian Tools Workspace",
