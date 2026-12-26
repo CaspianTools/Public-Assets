@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspian-postman/updates/2026/2026-12-26-sendhaste-2-135-group-emails.md",
+      "folder": "caspian-postman",
+      "product": "SendHaste",
+      "title": "SendHaste 2.135.0 — Email a group of your contacts",
+      "date": "2026-12-26",
+      "type": "release",
+      "social": false,
+      "summary": "Every organization can now write one email to a group of its contacts, and each person gets their own copy with an Unsubscribe link. It is for people who agreed to hear from you, up to 50 a day for an organization, and Compose shows how many are left. Before each group email you confirm that the people agreed, and your organization's name and postal address are written under it. Administrators can…",
+      "body": "Every organization can now write one email to a group of its contacts, and each person gets their own copy with an Unsubscribe link.\nIt is for people who agreed to hear from you, up to 50 a day for an organization, and **Compose** shows how many are left.\nBefore each group email you confirm that the people agreed, and your organization's name and postal address are written under it.\nAdministrators can send to groups, and they can let others do it with the new **Group emails** permission in **Settings**, under **Roles**.\nHow it works: https://docs.sendhaste.com/en/templates-groups",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspian-postman/updates/2026/2026-12-26-sendhaste-2-135-group-emails.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspian-postman/updates/2026/2026-12-26-sendhaste-2-135-group-emails.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-26-sendhaste-2-131-documentation.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
