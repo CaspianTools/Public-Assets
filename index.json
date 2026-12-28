@@ -2,6 +2,19 @@
   "version": 1,
   "items": [
     {
+      "id": "caspiantools/updates/2026/2026-12-28-privacy-pages-for-our-android-apps.md",
+      "folder": "caspiantools",
+      "product": "Caspian Tools Workspace",
+      "title": "Our Android apps now have their own privacy pages",
+      "date": "2026-12-28",
+      "type": "notice",
+      "social": false,
+      "summary": "Caspian Currency, Caspian Scanner and Caspian PDF Reader each have a privacy page of their own on caspiantools.com. Each page says in plain words what stays on your phone, what the app downloads or sends and to whom, and which permissions it asks for. You can read them at caspiantools.com/privacy/currency, caspiantools.com/privacy/scanner and caspiantools.com/privacy/pdf-reader.",
+      "body": "Caspian Currency, Caspian Scanner and Caspian PDF Reader each have a privacy page of their own on caspiantools.com. Each page says in plain words what stays on your phone, what the app downloads or sends and to whom, and which permissions it asks for. You can read them at caspiantools.com/privacy/currency, caspiantools.com/privacy/scanner and caspiantools.com/privacy/pdf-reader.",
+      "url": "https://github.com/CaspianTools/Public-Assets/blob/main/caspiantools/updates/2026/2026-12-28-privacy-pages-for-our-android-apps.md",
+      "rawUrl": "https://raw.githubusercontent.com/CaspianTools/Public-Assets/main/caspiantools/updates/2026/2026-12-28-privacy-pages-for-our-android-apps.md"
+    },
+    {
       "id": "caspian-postman/updates/2026/2026-12-26-sendhaste-2-135-group-emails.md",
       "folder": "caspian-postman",
       "product": "SendHaste",
